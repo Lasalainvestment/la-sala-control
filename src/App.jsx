@@ -25030,15 +25030,80 @@ function Resumen({c,coc,gas,cross,date}){
 
 function Cocina({coc,date}){
   if(!coc) return <div style={{textAlign:"center",padding:60,color:C.dim}}><p>Sin datos cocina — {fmtD(date)}</p></div>;
-  const byCat=useMemo(()=>{const cats={Pizzas:[],Hamburguesas:[],Alitas:[],Otros:[]};(coc.productos||[]).forEach(p=>{if(p.nombre.startsWith("PZ"))cats.Pizzas.push(p);else if(p.nombre.includes("HB"))cats.Hamburguesas.push(p);else if(p.nombre.includes("ALITAS"))cats.Alitas.push(p);else cats.Otros.push(p);});return Object.entries(cats).filter(([,v])=>v.length>0);},[coc]);
+  const _q=p=>(p.cant!=null?p.cant:(p.cantidad!=null?p.cantidad:1));
+  const byCat=useMemo(()=>{const cats={Pizzas:[],Pastas:[],Lasañas:[],Hamburguesas:[],Alitas:[],Otros:[]};(coc.productos||[]).forEach(p=>{const n=p.nombre||"";if(n.startsWith("PZ"))cats.Pizzas.push(p);else if(n.startsWith("PT"))cats.Pastas.push(p);else if(n.includes("LASAGNA")||n.includes("LASAÑA"))cats.Lasañas.push(p);else if(n.includes("HB"))cats.Hamburguesas.push(p);else if(n.includes("ALITAS"))cats.Alitas.push(p);else cats.Otros.push(p);});return Object.entries(cats).filter(([,v])=>v.length>0);},[coc]);
   const pieData=(coc.productos||[]).map((p,i)=>({name:p.nombre,value:p.valor,fill:PIE[i%PIE.length]}));
+
+  // ── DESGLOSE 80/20 ──────────────────────────────────────────────────────────
+  const rep=useMemo(()=>{
+    const prods=coc.productos||[];
+    const esPizza=p=>(p.nombre||"").startsWith("PZ");
+    const total=coc.total||prods.reduce((s,p)=>s+(p.valor||0),0);
+    const pizza=prods.filter(esPizza).reduce((s,p)=>s+(p.valor||0),0);
+    const noPizza=total-pizza;
+    const uds=prods.reduce((s,p)=>s+_q(p),0);
+    const udsPizza=prods.filter(esPizza).reduce((s,p)=>s+_q(p),0);
+    const aliado=Math.round(total*0.8);           // 80% contractual
+    const sala=total-aliado;                       // 20% contractual
+    const salaCat=noPizza+Math.round(pizza*0.2);   // reparto por categoría
+    const aliadoCat=total-salaCat;
+    return {total,pizza,noPizza,uds,udsPizza,aliado,sala,salaCat,aliadoCat,
+            dif:salaCat-sala, pctPizza:total?pizza/total*100:0};
+  },[coc]);
+  const R=(a,b,c,bold)=>(<div style={{display:"flex",justifyContent:"space-between",padding:"6px 0",borderBottom:`1px solid ${C.bdr}18`,fontSize:14}}>
+    <span style={{color:bold?C.text:C.dim,fontWeight:bold?700:400}}>{a}</span>
+    <span style={{color:c||C.text,fontWeight:bold?700:600}}>{b}</span></div>);
 
   return(<div>
     <h2 style={{fontFamily:"'Poppins',sans-serif",fontSize:22,color:C.orange,margin:"0 0 14px"}}>🍕 Cocina — {fmtD(date)}</h2>
     <Card accent={C.orange} style={{background:C.orange+"08"}}>
       <div style={{display:"flex",justifyContent:"space-between"}}>
         <div><div style={{fontSize:14,color:C.dim}}>Total</div><div style={{fontSize:32,fontWeight:700,color:C.orange,fontFamily:"'Poppins',sans-serif"}}>{fmtF(coc.total)}</div></div>
-        <div style={{textAlign:"right"}}><div style={{fontSize:14,color:C.dim}}>Productos</div><div style={{fontSize:32,fontWeight:700,color:C.text,fontFamily:"'Poppins',sans-serif"}}>{coc.total_units}</div></div>
+        <div style={{textAlign:"right"}}><div style={{fontSize:14,color:C.dim}}>Productos</div><div style={{fontSize:32,fontWeight:700,color:C.text,fontFamily:"'Poppins',sans-serif"}}>{coc.total_units!=null?coc.total_units:rep.uds}</div></div>
+      </div>
+    </Card>
+
+    {/* ═══ DESGLOSE 80/20 ═══ */}
+    <Card accent={C.red}>
+      <Sec color={C.red}>⚖️ Reparto 80/20 — contrato vigente</Sec>
+      <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10,marginBottom:12}}>
+        <div style={{background:C.red+"12",borderRadius:8,padding:"10px 12px"}}>
+          <div style={{fontSize:12,color:C.dim,textTransform:"uppercase",letterSpacing:.5}}>80% Aliado cocina</div>
+          <div style={{fontSize:24,fontWeight:700,color:C.red,fontFamily:"'Poppins',sans-serif"}}>{fmtF(rep.aliado)}</div>
+        </div>
+        <div style={{background:C.green+"12",borderRadius:8,padding:"10px 12px"}}>
+          <div style={{fontSize:12,color:C.dim,textTransform:"uppercase",letterSpacing:.5}}>20% La Sala</div>
+          <div style={{fontSize:24,fontWeight:700,color:C.green,fontFamily:"'Poppins',sans-serif"}}>{fmtF(rep.sala)}</div>
+        </div>
+      </div>
+      <div style={{height:14,borderRadius:7,overflow:"hidden",display:"flex",marginBottom:4}}>
+        <div style={{width:"80%",background:C.red}}/><div style={{width:"20%",background:C.green}}/>
+      </div>
+      <p style={{fontSize:12,color:C.dim,margin:"0 0 14px"}}>El 80% se calcula sobre TODA la venta de cocina, sea pizza o no.</p>
+
+      <Sec color={C.orange}>🍕 Composición de la venta de cocina</Sec>
+      {R("Pizza (referencias PZ)",`${fmtF(rep.pizza)} · ${rep.pctPizza.toFixed(1)}%`,C.orange)}
+      {R("No-pizza (pastas, lasañas, hamburguesas, alitas, otros)",`${fmtF(rep.noPizza)} · ${(100-rep.pctPizza).toFixed(1)}%`,C.red)}
+      {R("Unidades",`${rep.uds} (${rep.udsPizza} pizzas)`,C.dim)}
+      <div style={{height:10,borderRadius:5,overflow:"hidden",display:"flex",margin:"10px 0 16px",background:C.bdr}}>
+        <div style={{width:`${rep.pctPizza}%`,background:C.orange}}/><div style={{flex:1,background:C.red+"99"}}/>
+      </div>
+
+      <Sec color={C.cyan}>📐 Reparto alternativo por categoría</Sec>
+      <p style={{fontSize:12,color:C.dim,margin:"0 0 8px"}}>80/20 solo sobre pizza; el resto de la carta queda 100% para La Sala.</p>
+      {R("Le correspondería a La Sala",fmtF(rep.salaCat),C.green)}
+      {R("Le correspondería al aliado",fmtF(rep.aliadoCat),C.dim)}
+      <div style={{background:rep.dif>0?C.red+"15":C.green+"15",borderRadius:8,padding:"12px 14px",marginTop:12,
+                   border:`1px solid ${rep.dif>0?C.red:C.green}40`}}>
+        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
+          <span style={{fontSize:14,fontWeight:700,color:C.text}}>Diferencial del día</span>
+          <span style={{fontSize:26,fontWeight:700,color:rep.dif>0?C.red:C.green,fontFamily:"'Poppins',sans-serif"}}>{fmtF(rep.dif)}</span>
+        </div>
+        <p style={{fontSize:12,color:C.dim,margin:"6px 0 0"}}>
+          {rep.dif>0
+            ? `La Sala recibió ${fmtF(rep.sala)} en vez de ${fmtF(rep.salaCat)}: el 80/20 aplicado a producto que no es pizza le costó ${fmtF(rep.dif)} hoy.`
+            : "La cocina vendió solo pizza: el contrato describe exactamente el negocio del día y no hay diferencial."}
+        </p>
       </div>
     </Card>
     <Card>
@@ -25050,9 +25115,9 @@ function Cocina({coc,date}){
       </ResponsiveContainer>
     </Card>
     {byCat.map(([cat,prods])=><Card key={cat}>
-      <Sec color={C.orange}>{cat} ({prods.reduce((s,p)=>s+p.cantidad,0)} uds — {fmtF(prods.reduce((s,p)=>s+p.valor,0))})</Sec>
+      <Sec color={C.orange}>{cat} ({prods.reduce((s,p)=>s+_q(p),0)} uds — {fmtF(prods.reduce((s,p)=>s+p.valor,0))}){cat!=="Pizzas"&&<span style={{color:C.red,fontSize:12,fontWeight:400,marginLeft:8}}>· paga 80% sin ser pizza</span>}</Sec>
       {prods.sort((a,b)=>b.valor-a.valor).map((p,i)=><div key={i} style={{display:"flex",justifyContent:"space-between",padding:"5px 0",borderBottom:`1px solid ${C.bdr}15`,fontSize:14}}>
-        <span>{p.nombre}</span><span><span style={{color:C.dim,marginRight:8}}>{p.cantidad}×</span><span style={{color:C.orange,fontWeight:600}}>{fmtF(p.valor)}</span></span>
+        <span>{p.nombre}{p.comanda&&<span style={{color:C.muted,fontSize:11,marginLeft:6}}>{p.comanda}</span>}</span><span><span style={{color:C.dim,marginRight:8}}>{_q(p)}×</span><span style={{color:C.orange,fontWeight:600}}>{fmtF(p.valor)}</span><span style={{color:C.red,fontSize:11,marginLeft:8}}>−{fmtF(Math.round(p.valor*0.8))}</span></span>
       </div>)}
     </Card>)}
   </div>);
