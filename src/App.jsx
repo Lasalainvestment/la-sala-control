@@ -1569,6 +1569,62 @@ const PRELOADED_CUADRES = [
     efectivo: 0, tarjeta: 690800, otros_pago: 0,
     pizza_80: 320320, gastos: 364400, nomina: 200000, costo_financiero: 34540,
     neto_sala: 292140, faltante: -43800,
+  },
+  {
+    date: "2026-11-29", venta_total: 378600,
+    estanco: 18000, cocteles: 126000, pizzeria: 234600, otros_venta: 0,
+    efectivo: 61100, tarjeta: 9000, otros_pago: 0,
+    pizza_80: 187680, gastos: 178500, nomina: 130000, costo_financiero: 450,
+    neto_sala: -118030, faltante: 0,
+  },
+  {
+    date: "2026-12-01", venta_total: 1500200,
+    estanco: 222000, cocteles: 551000, pizzeria: 727200, otros_venta: 0,
+    efectivo: 0, tarjeta: 1466400, otros_pago: 0,
+    pizza_80: 581760, gastos: 7870, nomina: 140000, costo_financiero: 73320,
+    neto_sala: 697250, faltante: -114070,
+  },
+  {
+    date: "2026-12-02", venta_total: 1012200,
+    estanco: 18000, cocteles: 520000, pizzeria: 474200, otros_venta: 0,
+    efectivo: 6800, tarjeta: 776400, otros_pago: 0,
+    pizza_80: 379360, gastos: 89000, nomina: 140000, costo_financiero: 38820,
+    neto_sala: 365020, faltante: 0,
+  },
+  {
+    date: "2026-12-03", venta_total: 842600,
+    estanco: 33000, cocteles: 234000, pizzeria: 575600, otros_venta: 0,
+    efectivo: 0, tarjeta: 727800, otros_pago: 0,
+    pizza_80: 460480, gastos: 20500, nomina: 130000, costo_financiero: 36390,
+    neto_sala: 195230, faltante: -35700,
+  },
+  {
+    date: "2026-12-04", venta_total: 1755300,
+    estanco: 571000, cocteles: 256500, pizzeria: 927800, otros_venta: 0,
+    efectivo: 1210, tarjeta: 1175600, otros_pago: 0,
+    pizza_80: 742240, gastos: 378490, nomina: 200000, costo_financiero: 58780,
+    neto_sala: 375790, faltante: 0,
+  },
+  {
+    date: "2026-12-05", venta_total: 2818400,
+    estanco: 561000, cocteles: 733000, pizzeria: 1524400, otros_venta: 0,
+    efectivo: 16820, tarjeta: 1944200, otros_pago: 0,
+    pizza_80: 1219520, gastos: 657380, nomina: 200000, costo_financiero: 97210,
+    neto_sala: 644290, faltante: 0,
+  },
+  {
+    date: "2026-12-06", venta_total: 564400,
+    estanco: 120000, cocteles: 136000, pizzeria: 308400, otros_venta: 0,
+    efectivo: 0, tarjeta: 382400, otros_pago: 0,
+    pizza_80: 246720, gastos: 317000, nomina: 130000, costo_financiero: 19120,
+    neto_sala: -148440, faltante: -265000,
+  },
+  {
+    date: "2026-12-07", venta_total: 521400,
+    estanco: 55000, cocteles: 242000, pizzeria: 224400, otros_venta: 0,
+    efectivo: 0, tarjeta: 491400, otros_pago: 0,
+    pizza_80: 179520, gastos: 31000, nomina: 130000, costo_financiero: 24570,
+    neto_sala: 156310, faltante: -131000,
   }
 ];
 
@@ -4538,6 +4594,189 @@ const PRELOADED_COCINA = [
       { nombre: "LASAGNA MIXTA", cant: 1, valor: 43000, comanda: "A-019133" }
     ],
     nota: "🍕 SÁBADO 28-NOV — COCINA $400.400 EN 12 UNIDADES SOBRE 7 COMANDAS (A-019123 a A-019133). Suma exacta contra el POS. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $213.760, el tercero más alto del archivo. La Sala recibió $80.080 (el 20% plano) cuando por categoría le correspondían $293.840 ($267.200 del 100% de no-pizza + $26.640 del 20% de las pizzas). 📊 SOLO EL 33,3% FUE PIZZA: tres pizzas (Pototo grande $67.200, Pepernata pequeña $38.400 y Napolitana personal $27.600) por $133.200, contra 9 unidades de no-pizza por $267.200 — cuatro pastas, dos lasañas mixtas, papas a la francesa y una adición de queso. 🚨 EL ACUMULADO ROMPE LA BARRERA DE LOS TRES MILLONES: 27 DÍAS MEDIDOS, $3.072.540, promedio $113.798 por día operado, unos $3.414.000 MENSUALES. Y el promedio sigue SUBIENDO día tras día porque la carta de no-pizza sigue creciendo. 📌 LAS PASTAS SON AHORA LA CATEGORÍA MÁS VENDIDA DE LA COCINA. En los dos días del fin de semana se vendieron 9 pastas contra 6 pizzas. Aparece hoy otro SKU nuevo, PT POLLO BECHAMEL JR, y las dos presentaciones JR y RG de la pasta al campo. EN DOS DÍAS LA COCINA VENDIÓ $1.252.200 Y EL CONTRATO SE LLEVÓ $787.680 POR ENCIMA DE LO QUE CORRESPONDERÍA POR CATEGORÍA. 📌 RECOMENDACIÓN SIN CAMBIOS Y CADA DÍA MÁS URGENTE: el 80/20 debe aplicar únicamente a las referencias PZ. Pastas, lasañas, hamburguesas, alitas, nachos y papas fuera del reparto o a maquila sobre costo."
+  },
+  {
+    date: "2026-11-29", total: 234600,
+    productos: [
+      { nombre: "PZ HAWAIANA MEDIANA", cant: 1, valor: 52800, comanda: "A-019141" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019141" },
+      { nombre: "LASAGNA VEGETARIANA", cant: 1, valor: 36000, comanda: "A-019143" },
+      { nombre: "ADICION COMIDA", cant: 1, valor: 5000, comanda: "A-019143" },
+      { nombre: "LASAGNA MIXTA", cant: 2, valor: 86000, comanda: "A-019144" },
+      { nombre: "PZ PEPERNATA MEDIANA", cant: 1, valor: 52800, comanda: "A-019145" }
+    ],
+    nota: "🍕 DOMINGO 29-NOV — COCINA $234.600 EN 7 UNIDADES SOBRE 4 COMANDAS (A-019141 a A-019145). Suma exacta contra el POS. 📌 ESTE CUADRE LLEGÓ EL 16-DIC Y CIERRA EL HUECO DE NOVIEMBRE. Las notas manuscritas del turno dicen 28/nov, pero es un error de fecha: el sábado 28 ya estaba en el archivo con su propio cuadre de $1.211.400, las tirillas de inventario de este día SÍ dicen 29/nov, el sello del POS es 11/30/2026 00:40:18 y las comandas A-019141 a A-019145 caen justo entre las del sábado 28 (A-019123 a A-019133) y las del martes 01-dic (desde A-019149). Cuatro pruebas independientes: ES EL DOMINGO 29. ✅ BUEN MIX: dos pizzas medianas (Hawaiana y Pepernata) por $105.600, EL 45,0% DE LA COCINA. El no-pizza fueron $129.000 en dos lasañas mixtas, una lasaña vegetariana, una adición y un empaque. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $103.200. La Sala recibió $46.920 cuando por categoría le correspondían $150.120. 📌 CON ESTE DÍA, NOVIEMBRE QUEDA COMPLETO Y EL ACUMULADO DEL DIFERENCIAL LLEGA A 35 DÍAS MEDIDOS Y $5.527.100, promedio $157.917 por día operado. 🆕 SKU NUEVO: LASAGNA VEGETARIANA $36.000. Es la cuarta variedad de lasaña del archivo (res, pollo, mixta y vegetariana) y ninguna es pizza. 📄 LA FACTURA DE MUESTRA A-019145 CONFIRMA DOS PRECIOS: PZ PEPERNATA MEDIANA $52.800 y, sobre todo, GASEOSA $6.000 — es la primera vez en el archivo que vemos la gaseosa facturada con precio propio y no como mezclador a $0."
+  },
+  {
+    date: "2026-12-01", total: 727200,
+    productos: [
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019149" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019150" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019150" },
+      { nombre: "PZ AB ESPECIAL MEDIANA", cant: 1, valor: 54000, comanda: "A-019151" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019151" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019152" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019152" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019153" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019153" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019153" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019154" },
+      { nombre: "PZ MEXICANA PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019154" },
+      { nombre: "LASAGNA MIXTA", cant: 2, valor: 86000, comanda: "A-019155" },
+      { nombre: "PZ ESPAÑOLA PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019155" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019156" },
+      { nombre: "PZ HAWAIANA PEQUEÑA", cant: 1, valor: 38400, comanda: "A-019158" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019158" },
+      { nombre: "PZ AB CARNES GRANDE", cant: 1, valor: 67200, comanda: "A-019159" },
+      { nombre: "PZ POTOTO GRANDE", cant: 1, valor: 67200, comanda: "A-019160" },
+      { nombre: "PT CARBONARA JR", cant: 1, valor: 31200, comanda: "A-019161" },
+      { nombre: "PZ AB ESPECIAL MEDIANA", cant: 1, valor: 54000, comanda: "A-019162" }
+    ],
+    nota: "🍕 MARTES 01-DIC — COCINA $727.200 EN 22 UNIDADES SOBRE 13 COMANDAS (A-019149 a A-019162). Suma exacta contra el POS, verificada línea por línea. ES LA MEJOR COCINA DE UN MARTES EN TODO EL ARCHIVO. ✅ Y POR UNA VEZ EL MIX ES FAVORABLE: 8 PIZZAS POR $399.600, EL 55,0% DE LA COCINA. Es el mejor porcentaje de pizza desde el 05-nov y contrasta con el 15,8% del viernes 27-nov. Las ocho pizzas son AB Especial mediana (2), Pototo grande, Pototo pequeña, Mexicana pequeña, Española pequeña, Hawaiana pequeña y AB Carnes grande. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $262.080. La Sala recibió $145.440 (el 20% plano de $727.200) cuando por categoría le correspondían $407.520 ($327.600 del 100% de no-pizza + $79.920 del 20% de las pizzas). 📌 OJO CON LA LECTURA: aunque hoy el mix fue el mejor en un mes, el diferencial sigue siendo el CUARTO MÁS ALTO DEL ARCHIVO. Eso es exactamente lo que había que demostrar: NI SIQUIERA CON LA COCINA VENDIENDO 55% PIZZA EL CONTRATO DEJA DE COSTAR. Con $327.600 de alitas, lasañas, papas, nachos, pasta y empaques, el aliado se llevó $262.080 que no le corresponden por categoría. 📈 ACUMULADO DE 28 DÍAS MEDIDOS: $3.334.620, promedio $119.094 por día operado, unos $3.573.000 MENSUALES. El promedio SIGUE SUBIENDO (venía de $113.798) y ya lleva cinco días consecutivos al alza. 🚩 TRES EMPAQUES A $2.000 ($6.000 en total) TAMBIÉN PAGAN EL 80%: el aliado se llevó $4.800 por unas cajas de cartón. Es un detalle menor en pesos pero deja claro lo absurdo del alcance actual: el reparto se aplica sobre el EMPAQUE. 📌 LASAGNA MIXTA: la línea viene por $86.000 y el acumulado del POS marca 2 unidades, así que confirma el precio unitario de $43.000 ya documentado el 27 y 28 de noviembre."
+  },
+  {
+    date: "2026-12-02", total: 474200,
+    productos: [
+      { nombre: "HB DE RES", cant: 1, valor: 35000, comanda: "A-019163" },
+      { nombre: "HB HAWAIANA", cant: 1, valor: 37000, comanda: "A-019163" },
+      { nombre: "PT CARBONARA RG", cant: 1, valor: 38400, comanda: "A-019164" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019164" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019165" },
+      { nombre: "PT AL CAMPO JR", cant: 1, valor: 32400, comanda: "A-019165" },
+      { nombre: "PZ PEPERNATA PEQUEÑA", cant: 1, valor: 38400, comanda: "A-019165" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019166" },
+      { nombre: "LASAGNA MIXTA", cant: 3, valor: 129000, comanda: "A-019167" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019167" },
+      { nombre: "HB HAWAIANA", cant: 1, valor: 37000, comanda: "A-019167" }
+    ],
+    nota: "🍕🚨 MIÉRCOLES 02-DIC — EL SEGUNDO DIFERENCIAL 80/20 MÁS ALTO DE TODO EL ARCHIVO: $348.640. Solo lo supera el viernes 27-nov ($573.920). 📊 COCINA $474.200 EN 13 UNIDADES SOBRE 5 COMANDAS (A-019163 a A-019167). Suma exacta contra el POS. 🚨 UNA SOLA PIZZA EN TODA LA NOCHE: la Pepernata pequeña de $38.400, EL 8,1% DE LA COCINA. Las otras 12 unidades, $435.800, son 3 lasañas mixtas, 2 lasañas de pollo, 2 hamburguesas hawaianas, 1 hamburguesa de res, 2 pastas, nachos y papas. ⚖️ EL CÁLCULO: La Sala recibió $94.840 (el 20% plano de $474.200) cuando por categoría le correspondían $443.480 ($435.800 del 100% de no-pizza + $7.680 del 20% de la única pizza). SE FUERON $348.640 AL ALIADO POR LASAÑAS, HAMBURGUESAS Y PASTAS. 📌 LA COMPARACIÓN CON AYER ES DEMOLEDORA Y VALE MÁS QUE CUALQUIER ARGUMENTO: el martes la cocina vendió $727.200 con 55% de pizza y el diferencial fue $262.080; hoy vendió $474.200, un 35% MENOS, y el diferencial fue $348.640, un 33% MÁS. EL COSTO DEL CONTRATO NO DEPENDE DE CUÁNTO VENDE LA COCINA SINO DE QUÉ VENDE. Dos días seguidos, el mismo mes, misma cocina, mismo aliado. 📈 ACUMULADO DE 29 DÍAS: $3.683.260, promedio $127.009 por día operado, unos $3.810.000 MENSUALES. El promedio lleva SEIS DÍAS CONSECUTIVOS AL ALZA y ya pasó la barrera de los $125.000 diarios. 🍝 LA LASAÑA MIXTA ES EL PRODUCTO DEL DÍA: 3 unidades por $129.000, el 27% de toda la cocina. Confirma además el precio unitario de $43.000 por tercera vez. Y es, junto con las hamburguesas, exactamente el tipo de plato que nunca estuvo en el objeto del contrato de pizzería."
+  },
+  {
+    date: "2026-12-03", total: 575600,
+    productos: [
+      { nombre: "PT CARBONARA RG", cant: 2, valor: 76800, comanda: "A-019172" },
+      { nombre: "PZ AB ESPECIAL PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019172" },
+      { nombre: "HB HAWAIANA", cant: 1, valor: 37000, comanda: "A-019173" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019173" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019173" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019173" },
+      { nombre: "PZ AB ESPECIAL PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019173" },
+      { nombre: "PZ HAWAIANA PEQUEÑA", cant: 1, valor: 38400, comanda: "A-019173" },
+      { nombre: "LASAGNA DE RES", cant: 1, valor: 40000, comanda: "A-019174" },
+      { nombre: "PZ FLORENTINA PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019175" },
+      { nombre: "PZ HAWAIANA MEDIANA", cant: 1, valor: 52800, comanda: "A-019176" },
+      { nombre: "PZ AB ESPECIAL MEDIANA", cant: 1, valor: 54000, comanda: "A-019176" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019176" },
+      { nombre: "HB DE POLLO", cant: 1, valor: 37000, comanda: "A-019177" }
+    ],
+    nota: "🍕✅ JUEVES 03-DIC — EL MEJOR MIX DE PIZZA DEL ÚLTIMO MES: 66,5%. COCINA $575.600 EN 15 UNIDADES SOBRE 6 COMANDAS (A-019172 a A-019177). Suma exacta contra el POS. 🍕 NUEVE PIZZAS POR $382.800: tres Pototo pequeñas, dos AB Especial pequeñas, una Hawaiana pequeña, una Florentina pequeña, una Hawaiana mediana y una AB Especial mediana. El no-pizza fueron $192.800 en dos pastas carbonara RG, una lasaña de res, dos hamburguesas y un empaque. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $154.240, el más bajo desde el 25-nov. La Sala recibió $115.120 (el 20% plano) cuando por categoría le correspondían $269.360. 📌 ESTE DÍA COMPLETA LA SERIE DE TRES QUE MÁS CLARO LO DEJA TODO, Y SON TRES DÍAS SEGUIDOS: martes 55% pizza → diferencial $262.080; miércoles 8% pizza → $348.640; jueves 66% pizza → $154.240. LA RELACIÓN ES PERFECTAMENTE INVERSA Y ESTÁ MEDIDA EN DÍAS CONSECUTIVOS, CON LA MISMA COCINA Y EL MISMO ALIADO. No hay forma más limpia de demostrar que el problema es el ALCANCE del contrato y no su porcentaje. 📈 ACUMULADO DE 30 DÍAS: $3.837.500, promedio $127.917 por día operado, unos $3.838.000 MENSUALES. ⚠️ Y OJO CON EL MATIZ, PORQUE ES EL ARGUMENTO QUE EL ALIADO VA A USAR: aun en el MEJOR día de mix del mes, con dos tercios de la cocina en pizza, el contrato le costó a La Sala $154.240. El piso del daño no es cero mientras la carta siga teniendo pastas, lasañas y hamburguesas. 🆕 DOS SKU NUEVOS DOCUMENTADOS: PZ FLORENTINA PEQUEÑA $39.600 y HB DE POLLO $37.000. Y la línea de PT CARBONARA RG por $76.800 con 2 unidades en el acumulado confirma el precio unitario de $38.400."
+  },
+  {
+    date: "2026-12-04", total: 927800,
+    productos: [
+      { nombre: "PZ POTOTO MEDIANA", cant: 1, valor: 54000, comanda: "A-019179" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019180" },
+      { nombre: "LASAGNA DE RES", cant: 1, valor: 40000, comanda: "A-019180" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019180" },
+      { nombre: "PZ POLLO CHAMPI MEDIANA", cant: 1, valor: 54000, comanda: "A-019181" },
+      { nombre: "PZ PEPERNATA GRANDE", cant: 1, valor: 66000, comanda: "A-019182" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019184" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019185" },
+      { nombre: "PT AL CAMPO RG", cant: 1, valor: 40200, comanda: "A-019185" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019185" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019186" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019186" },
+      { nombre: "HB DE RES", cant: 1, valor: 35000, comanda: "A-019186" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019187" },
+      { nombre: "FOCACCIA", cant: 1, valor: 14000, comanda: "A-019188" },
+      { nombre: "CHAMPIÑONES PARMESANOS", cant: 1, valor: 28800, comanda: "A-019188" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019188" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019189" },
+      { nombre: "PZ AB CARNES GRANDE", cant: 1, valor: 67200, comanda: "A-019190" },
+      { nombre: "PZ POLLO CHAMPI MEDIANA", cant: 1, valor: 54000, comanda: "A-019191" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019194" },
+      { nombre: "ADICION COMIDA", cant: 1, valor: 4000, comanda: "A-019194" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019195" },
+      { nombre: "ADICION COMIDA", cant: 1, valor: 4000, comanda: "A-019195" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019196" },
+      { nombre: "ADICION COMIDA", cant: 1, valor: 4000, comanda: "A-019196" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019197" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 2, valor: 63600, comanda: "A-019198" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019198" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019199" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019199" }
+    ],
+    nota: "🍕🚨🚨 VIERNES 04-DIC — EL SEGUNDO DIFERENCIAL 80/20 MÁS ALTO DE TODO EL ARCHIVO: $506.080. Solo lo supera el viernes 27-nov ($573.920), y los dos son viernes. 📊 COCINA $927.800 EN 32 UNIDADES SOBRE 20 COMANDAS (A-019179 a A-019199). Suma exacta contra el POS, verificada línea por línea. ES LA SEGUNDA MEJOR COCINA DEL ARCHIVO. 🚨 SOLO EL 31,8% FUE PIZZA: cinco pizzas por $295.200 contra 27 unidades de no-pizza por $632.600. ⚖️ La Sala recibió $185.560 (el 20% plano) cuando por categoría le correspondían $691.640 ($632.600 del 100% de no-pizza + $59.040 del 20% de las pizzas). MEDIO MILLÓN DE PESOS EN UNA NOCHE. 🍟 Y EL DETALLE DE LA CARTA ES LA PRUEBA MÁS CLARA DE QUE EL CONTRATO QUEDÓ OBSOLETO: el producto más vendido del día fueron OCHO PORCIONES DE PAPAS A LA FRANCESA ($88.000) y el segundo SIETE DE ALITAS BBQ ($222.600). Entre papas y alitas, $310.600 — más que las cinco pizzas juntas. Y sobre esos $310.600 el aliado se llevó $248.480. 🆕 TRES SKU NUEVOS, TODOS FUERA DE LA CATEGORÍA PIZZA: FOCACCIA $14.000, CHAMPIÑONES PARMESANOS $28.800 y PZ PEPERNATA GRANDE $66.000. La carta sigue creciendo hacia la picada y la pasta, que es justo la dirección que más le cuesta a La Sala bajo el reparto actual. 📈 ACUMULADO DE 31 DÍAS: $4.343.580, promedio $140.115 por día operado, unos $4.203.000 MENSUALES. EL ACUMULADO PASÓ LOS CUATRO MILLONES Y EL PROMEDIO LOS $140.000 DIARIOS. Hace dos semanas el promedio era de $88.000: no es que el contrato haya cambiado, es que la carta de no-pizza no deja de crecer. 📌 DICIEMBRE VA EN CUATRO DÍAS Y YA ACUMULA $1.271.040 DE DIFERENCIAL. A este ritmo el mes cierra por encima de $4.500.000. Cada semana que pasa sin sentarse con el aliado cuesta alrededor de un millón de pesos."
+  },
+  {
+    date: "2026-12-05", total: 1524400,
+    productos: [
+      { nombre: "PZ PEPERNATA GRANDE", cant: 1, valor: 66000, comanda: "A-019201" },
+      { nombre: "PZ PEPERNATA PEQUEÑA", cant: 1, valor: 38400, comanda: "A-019201" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019201" },
+      { nombre: "PZ POLLO CHAMPI MEDIANA", cant: 1, valor: 54000, comanda: "A-019203" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019203" },
+      { nombre: "PT AL CAMPO RG", cant: 2, valor: 80400, comanda: "A-019204" },
+      { nombre: "LASAGNA DE RES", cant: 2, valor: 80000, comanda: "A-019205" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019206" },
+      { nombre: "HB DE RES", cant: 1, valor: 35000, comanda: "A-019206" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019206" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019207" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019208" },
+      { nombre: "ADICION COMIDA", cant: 1, valor: 4000, comanda: "A-019208" },
+      { nombre: "PZ MEXICANA GRANDE", cant: 1, valor: 67200, comanda: "A-019209" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019209" },
+      { nombre: "HB DE POLLO", cant: 1, valor: 37000, comanda: "A-019210" },
+      { nombre: "PT POLLO BECHAMEL RG", cant: 1, valor: 38400, comanda: "A-019210" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019211" },
+      { nombre: "LASAGNA MIXTA", cant: 2, valor: 86000, comanda: "A-019212" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019212" },
+      { nombre: "PZ POTOTO MEDIANA", cant: 1, valor: 54000, comanda: "A-019212" },
+      { nombre: "NACHOS ESPECIALES", cant: 1, valor: 36000, comanda: "A-019213" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019213" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019214" },
+      { nombre: "HB DE RES", cant: 3, valor: 105000, comanda: "A-019215" },
+      { nombre: "HB DE RES", cant: 1, valor: 35000, comanda: "A-019215" },
+      { nombre: "LASAGNA MIXTA", cant: 2, valor: 86000, comanda: "A-019216" },
+      { nombre: "PZ POTOTO PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019217" },
+      { nombre: "PZ AB ESPECIAL MEDIANA", cant: 1, valor: 54000, comanda: "A-019218" },
+      { nombre: "HB DE RES", cant: 1, valor: 35000, comanda: "A-019220" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019221" },
+      { nombre: "PT AL CAMPO RG", cant: 1, valor: 40200, comanda: "A-019221" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019221" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019221" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019223" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019223" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019224" },
+      { nombre: "PZ AB CARNES PEQUEÑA", cant: 1, valor: 39600, comanda: "A-019224" }
+    ],
+    nota: "🍕🚨🚨🚨 SÁBADO 05-DIC — EL DIFERENCIAL 80/20 MÁS ALTO DE TODO EL ARCHIVO, Y POR UN MARGEN ENORME: $857.600. El récord anterior era $573.920 del viernes 27-nov. HOY SE SUPERÓ EN UN 49%. 📊 COCINA $1.524.400 EN 43 UNIDADES SOBRE 20 COMANDAS (A-019201 a A-019224). Suma exacta contra el POS, verificada línea por línea. ES LA MEJOR COCINA DEL ARCHIVO DESDE EL 19 DE SEPTIEMBRE. 🚨 SOLO EL 29,7% FUE PIZZA: nueve pizzas por $452.400 contra 34 unidades de no-pizza por $1.072.000. ⚖️ La Sala recibió $304.880 (el 20% plano de $1.524.400) cuando por categoría le correspondían $1.162.480. CASI NOVECIENTOS MIL PESOS EN UNA SOLA NOCHE. 🍔 Y EL DETALLE DESARMA CUALQUIER DEFENSA DEL CONTRATO: el producto más vendido fueron SEIS HAMBURGUESAS DE RES ($210.000), seguidas de CUATRO LASAÑAS MIXTAS ($172.000), CINCO ALITAS ($159.000), TRES PASTAS AL CAMPO RG ($120.600), CINCO PAPAS A LA FRANCESA ($55.000), tres lasañas de pollo, dos lasañas de res, dos nachos, una hamburguesa de pollo y una pasta bechamel. UNA SOLA DE ESAS CATEGORÍAS —las hamburguesas— VENDIÓ CASI LA MITAD DE LO QUE VENDIERON LAS NUEVE PIZZAS JUNTAS. 📈 ACUMULADO DE 32 DÍAS: $5.201.180, promedio $162.537 por día operado, unos $4.876.000 MENSUALES. EL ACUMULADO PASÓ LOS CINCO MILLONES EN TREINTA Y DOS DÍAS DE MEDICIÓN y el promedio diario casi se dobló en dos semanas (venía de $88.430 el 18-nov). 📌 DICIEMBRE VA EN CINCO DÍAS Y ACUMULA $2.128.640 DE DIFERENCIAL. Si el mes sigue así cierra por encima de los seis millones, es decir MÁS QUE TODO EL ARRIENDO ANUAL QUE LE CORRESPONDE A LA SALA. Ese es el tamaño real del problema. 🆕 TRES SKU NUEVOS, los tres fuera de la categoría pizza o en formatos nuevos: PT POLLO BECHAMEL RG $38.400, PZ MEXICANA GRANDE $67.200 y PZ AB CARNES PEQUEÑA $39.600. 📄 LA FACTURA DE MUESTRA DEL DÍA CONFIRMA EL PRECIO DE LA PZ AB CARNES PEQUEÑA en $39.600."
+  },
+  {
+    date: "2026-12-06", total: 308400,
+    productos: [
+      { nombre: "PZ POLLO BBQ MEDIANA", cant: 1, valor: 54000, comanda: "A-019228" },
+      { nombre: "PZ MONTERREY GRANDE", cant: 1, valor: 67200, comanda: "A-019229" },
+      { nombre: "PZ HAWAIANA GRANDE", cant: 1, valor: 66000, comanda: "A-019229" },
+      { nombre: "ALITAS BBQ BUFFALO", cant: 1, valor: 31800, comanda: "A-019230" },
+      { nombre: "PAPAS A LA FRANCESA", cant: 1, valor: 11000, comanda: "A-019230" },
+      { nombre: "PT CARBONARA RG", cant: 1, valor: 38400, comanda: "A-019231" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019231" },
+      { nombre: "PAPAS A LA FRANCESA (CORTESÍA — facturada en ceros)", cant: 1, valor: 0, comanda: "A-019237" },
+      { nombre: "ADICION COMIDA (CORTESÍA — facturada en ceros)", cant: 1, valor: 0, comanda: "A-019237" }
+    ],
+    nota: "🍕 DOMINGO 06-DIC — COCINA $308.400 EN 9 LÍNEAS SOBRE 5 COMANDAS (A-019228 a A-019237). Suma exacta contra el POS. ✅ BUEN MIX: tres pizzas por $187.200, EL 60,7% DE LA COCINA — Monterrey grande, Hawaiana grande y Pollo BBQ mediana. El no-pizza fueron $121.200 en una pasta carbonara RG, una lasaña de pollo, unas alitas y unas papas. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $96.960, el más bajo desde el 25-nov. La Sala recibió $61.680 cuando por categoría le correspondían $158.640. 📈 ACUMULADO DE 33 DÍAS: $5.298.140, promedio $160.550 por día operado, unos $4.817.000 MENSUALES. 🔑🔑 Y AQUÍ ESTÁ EL HALLAZGO DEL DÍA, QUE CONFIRMA LO QUE VENÍAMOS PERSIGUIENDO DESDE EL 26-NOV: LA COMANDA A-019237 ESTÁ FACTURADA EN CEROS. Trae PAPAS A LA FRANCESA por $0 y ADICIÓN COMIDA por $0. ES UNA CORTESÍA, Y POR PRIMERA VEZ LA VEMOS DENTRO DE LA RELACIÓN DE PRODUCTOS DE COCINA, no en una factura suelta. 📌 LO IMPORTANTE ES LO QUE ESTO RESUELVE: una cortesía facturada en ceros NO entra a la base del 80/20, a diferencia de las alitas del 26-nov que se facturaron a precio pleno y sobre las que el aliado cobró $25.440. ES DECIR QUE EL POS SÍ TIENE CÓMO REGISTRAR UNA CORTESÍA SIN ACTIVAR EL REPARTO: el mecanismo existe y hoy se usó bien. LO QUE FALTA ES QUE SE USE SIEMPRE. Hay que darle la instrucción expresa al turno: TODA cortesía, degustación o consumo interno se factura en ceros con su propia comanda, nunca a precio pleno y después como gasto. 📌 Y ESO TAMBIÉN EXPLICA LAS BRECHAS DE ESTANCO: cuando el producto sale de bodega y la cortesía NO se registra ni siquiera en ceros, queda el hueco que venimos midiendo desde noviembre. 🆕 DOS SKU NUEVOS: PZ POLLO BBQ MEDIANA $54.000 y PZ HAWAIANA GRANDE $66.000."
+  },
+  {
+    date: "2026-12-07", total: 224400,
+    productos: [
+      { nombre: "PT BOLOGNESA RG", cant: 1, valor: 38400, comanda: "A-019241" },
+      { nombre: "PT CARBONARA RG", cant: 2, valor: 76800, comanda: "A-019241" },
+      { nombre: "LASAGNA DE POLLO", cant: 1, valor: 40000, comanda: "A-019241" },
+      { nombre: "PZ AB CARNES GRANDE", cant: 1, valor: 67200, comanda: "A-019242" },
+      { nombre: "EMPAQUE", cant: 1, valor: 2000, comanda: "A-019242" }
+    ],
+    nota: "🍕 LUNES 07-DIC — COCINA $224.400 EN 6 UNIDADES SOBRE 2 COMANDAS (A-019241 y A-019242). Suma exacta contra el POS. 📌 ES UN LUNES OPERANDO, que en el archivo es excepcional: la mayoría de los lunes La Sala cierra. 🚨 UNA SOLA PIZZA EN TODA LA NOCHE —la AB Carnes grande de $67.200— frente a cinco unidades de pasta y lasaña por $157.200. SOLO EL 29,9% FUE PIZZA. Una de las dos comandas del día (A-019241) fue íntegramente pasta italiana: bolognesa RG, dos carbonara RG y lasaña de pollo. ⚖️ DIFERENCIAL 80/20 DEL DÍA = $125.760. La Sala recibió $44.880 (el 20% plano de $224.400) cuando por categoría le correspondían $170.640. 📌 PONGÁMOSLO EN PERSPECTIVA PORQUE ASÍ SE ENTIENDE EL TAMAÑO DEL PROBLEMA: LA SALA SE QUEDÓ CON $44.880 DE TODA LA COCINA DEL DÍA, Y LA NÓMINA DEL TURNO FUE $130.000. La cocina no alcanzó ni para pagar un tercio de la gente que la atendió. 📈 ACUMULADO DE 34 DÍAS: $5.423.900, promedio $159.526 por día operado, unos $4.786.000 MENSUALES. 📊 Y EL BALANCE DE LA PRIMERA SEMANA DE DICIEMBRE ES LA CIFRA QUE HAY QUE LLEVAR A LA MESA DE NEGOCIACIÓN: DEL 1 AL 7 DE DICIEMBRE EL DIFERENCIAL ACUMULÓ $2.351.360 EN SIETE DÍAS. Día por día: $262.080, $348.640, $154.240, $506.080, $857.600, $96.960 y $125.760. No hubo un solo día en cero y el peor fue el sábado. 🆕 SKU NUEVO: PT BOLOGNESA RG $38.400. Van cuatro variedades de pasta documentadas en una semana (al campo, carbonara, pollo bechamel y bolognesa), todas en formatos JR y RG. LA PASTA YA ES UNA LÍNEA COMPLETA DE LA CARTA, NO UNA EXCEPCIÓN."
   }
 ];
 
@@ -9132,6 +9371,180 @@ const PRELOADED_BAR = [
       { nombre: "WHISKY COCTELERIA", cant: 1, precio_unit: 0, total: 0 }
     ],
     nota: "🍸 SÁBADO 28-NOV — VENTA $1.211.400. Neto La Sala $292.140. Cajero Manuel Rosero, entregó Gustavo C., sello POS 11/29/2026 02:25:32. 🎯 DATÁFONO CONCILIADO AL PESO POR PRIMERA VEZ EN SEMANAS: tarjetas $690.800 contra $690.800 del POS, CERO transacciones pendientes, CERO faltante de tarjeta. 🍹 COCTELERÍA $642.000 — LA SEGUNDA MÁS ALTA DE NOVIEMBRE. Valorizada: 8 cócteles K a $36.000 ($288.000), 2 PECERAS LA SALA a $95.000 ($190.000), 6 sodas italianas ($90.000), 2 limonadas de hierbabuena ($30.000), 2 jugos en agua ($20.000) y 1 michelada ($2.000) suman $620.000. Los $22.000 restantes corresponden a los 2 tragos dobles de whisky, lo que implica $11.000 cada uno. CRUCE DEL 100% asumiendo ese precio — es el último SKU de coctelería sin confirmar y la factura de muestra del día no lo trae. 📄 LA FACTURA DE MUESTRA CONFIRMA DOS PRECIOS AL PESO: 1 SODA ITALIANA $15.000 y 1 K COSMOPOLITAN $36.000 (sábado, sin 2x1), más 1 PT Carbonara JR $31.200. Total a cuenta $82.200 y PROPINA VOLUNTARIA DEL 10% = $8.220 que se cobra APARTE y no entra al cuadre. 📌 VALE LA PENA MIRAR LA PROPINA: si el 10% se liquidó sobre buena parte de los $1.211.400 del día, son más de $100.000 que circulan fuera del cuadre. No es plata de la casa, pero debe quedar documentado cómo se recauda y se reparte, porque hoy no hay ningún registro de eso en el archivo. 🚩🚩 LA BRECHA DE ESTANCO MÁS GRANDE DE NOVIEMBRE: −$94.000. Salieron 23 cervezas (16 nacionales, 6 importadas, 1 corona), 2 aguas y 2 Electrolit, que a carta valen $263.000, y el POS registró $169.000 de estanco. FALTAN 10,4 CERVEZAS NACIONALES SIN FACTURAR. 🔍 Y HOY LA EVIDENCIA ES CONCLUYENTE SOBRE LA CAUSA: el datáfono concilió EXACTO y el inventario cruzó 14 de 14 referencias sin una sola diferencia. ESO DESCARTA LAS DOS EXPLICACIONES ALTERNATIVAS: no es un problema de medios de pago, porque la tarjeta cuadra al peso; y no es faltante de mercancía, porque el conteo físico cuadra perfecto. SOLO QUEDA UNA POSIBILIDAD: SE SIRVIÓ PRODUCTO QUE NO SE FACTURÓ. Cortesías no registradas, mesas que se fueron sin cobrar, o consumo interno. 📌 ESTE ES EL DÍA PARA PEDIR EL DETALLE DE FACTURAS POR MESA, porque es el primero en que las otras dos hipótesis quedan formalmente descartadas por los propios documentos del día. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$5.600.401. CON LA CONVENCIÓN DE CAJA, y descontando las tres transferencias informadas por Juanma ($958.000 de base, $450.000 de administración y $80.000 del bulto de limón, $1.488.000 en total): +$2.462.901. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$106.271. EL FIN DE SEMANA (viernes y sábado) APORTÓ $2.858.200 DE VENTA Y +$368.152 DESPUÉS DE ARRIENDO, mientras que los tres días de martes a jueves dejaron −$311.636. LA SALA VIVE DE DOS DÍAS Y PIERDE LOS OTROS CUATRO: ese es el problema estructural de fondo, por encima del 80/20 y de la caja."
+  },
+  {
+    date: "2026-11-29", total_units: 19,
+    items: [
+      { nombre: "AMARILLO MEDIA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "CERVEZA NACIONAL", cant: 3, precio_unit: 9000, total: 27000 },
+      { nombre: "CIGARRILLOS", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "GASEOSA", cant: 7, precio_unit: 0, total: 0 },
+      { nombre: "K MEXICO LINDO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LIMONADA CEREZADA", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "LIMONADA DE COCO", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "SODA ITALIANA", cant: 4, precio_unit: 15000, total: 60000 }
+    ],
+    nota: "🍸 DOMINGO 29-NOV — VENTA $378.600, neto La Sala −$118.030. Cajero Manuel Rosero, entregó Gustavo C., sello POS 11/30/2026 00:40:18. Cuadre cerrado en CERO exacto. 📌 ESTE CUADRE LLEGÓ EL 16-DIC Y COMPLETA NOVIEMBRE. Las notas del turno están fechadas 28/nov por error; las tirillas de inventario dicen 29/nov, el sello del POS es del 30 a las 00:40 y las comandas encajan en la secuencia. 🎯🎯 Y HAY UNA CONFIRMACIÓN QUE VALE MÁS QUE CUALQUIER OTRA: EL CIERRE DE INVENTARIO DE ESTE DOMINGO COINCIDE EXACTO, EN LAS 51 REFERENCIAS, CON LA APERTURA DEL MARTES 01-DIC. Las cuatro diferencias que yo había atribuido al 29 Y al 30 de noviembre —cerveza nacional 185→182, gaseosa 72→65, amarillo media 3→2 y cigarrillos 1→0— se explican ÍNTEGRAMENTE con este solo día. ESO SIGNIFICA QUE EL LUNES 30 DE NOVIEMBRE NO HUBO OPERACIÓN. LA SERIE DE NOVIEMBRE QUEDA COMPLETA Y SIN HUECOS. 💵 DÍA DE EFECTIVO, Y ES EXCEPCIONAL: $61.100 en efectivo contra solo $9.000 de tarjeta. Es exactamente al revés de todo el archivo reciente, donde la tarjeta es el 85-90% de la venta. El datáfono lo confirma: 0 transacciones y $9.000 en tarjetas, conciliado al peso y SIN FALTANTE. 📌 Vale la pena entender por qué: si fue una falla del datáfono, un domingo de clientela distinta o simplemente bajo flujo, porque un día con el 84% de la venta en efectivo cambia por completo el riesgo de caja. 🎯 LA COCTELERÍA CRUZA AL PESO: 1 K México Lindo ($36.000), 4 sodas italianas ($60.000), 1 limonada cerezada y 1 de coco ($30.000) suman $126.000 contra $126.000 del POS. CRUCE DEL 100,0%. 🚩 EL ESTANCO SÍ QUEDA CORTO: solo $18.000, cuando las 3 cervezas nacionales ya valen $27.000. Faltan al menos $9.000 —una cerveza— y eso sin contar el paquete de cigarrillos ni las gaseosas, que la factura de muestra A-019145 prueba que se cobran a $6.000 cuando se venden solas. LA BRECHA REAL ESTÁ ENTRE $9.000 Y $21.000, que para un domingo de $378.600 es alta en proporción. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO (recalculado con este día): +$7.767.821. CON LA CONVENCIÓN DE CAJA: +$4.630.321. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en −$303.899. PERO OJO CON LA LECTURA, PORQUE EL NETO ENGAÑA: de los $178.500 de gastos, $173.500 son DEVOLUCIÓN DE SOBRANTES de caja de días anteriores, no gasto. Ver la nota de gastos. LIMPIO DE ESE MOVIMIENTO EL DÍA CERRÓ EN +$55.470, y después de arriendo en −$130.399. Sigue siendo un domingo flojo, pero no el desastre que muestra el neto."
+  },
+  {
+    date: "2026-12-01", total_units: 69,
+    items: [
+      { nombre: "CERVEZA NACIONAL", cant: 28, precio_unit: 9000, total: 252000 },
+      { nombre: "GASEOSA", cant: 5, precio_unit: 0, total: 0 },
+      { nombre: "TEQUILA BOTELLA", cant: 4, precio_unit: 0, total: 0 },
+      { nombre: "JUGO EN AGUA", cant: 1, precio_unit: 10000, total: 10000 },
+      { nombre: "K COCO LOCO", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K MARGARITA", cant: 24, precio_unit: 18000, total: 432000 },
+      { nombre: "K WHITE SKY", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LIMONADA CEREZADA", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "MICHELADA", cant: 1, precio_unit: 2000, total: 2000 },
+      { nombre: "SODA ITALIANA", cant: 2, precio_unit: 15000, total: 30000 }
+    ],
+    nota: "🍸🏆 MARTES 01-DIC — VENTA $1.500.200 Y NETO LA SALA $697.250. ES EL CUARTO MEJOR NETO DE UN MARTES EN TODO EL ARCHIVO y el mejor desde julio; en venta es el tercer martes más alto. Cajero Manuel Rosero, entregó Gus C., sello POS 12/02/2026 00:28:45. ✅ DATÁFONO CONCILIADO: la tirilla manual marca 1 transacción pendiente y $1.404.270 en tarjetas, que con los $65.000 de esa transacción dan $1.469.270 contra $1.466.400 del POS. La diferencia es de $2.870, exactamente el faltante de tarjeta que el turno registró en gastos. Cuadre limpio. 🍹 COCTELERÍA $551.000 — 27 CÓCTELES K EN UN MARTES, EL MAYOR NÚMERO DEL ARCHIVO. Valorizada con 2x1 de martes: 24 margaritas son 12 parejas, 2 coco loco son 1 pareja y 1 White Sky va suelto, es decir 14 cobros de $36.000 = $504.000, más 2 sodas italianas ($30.000), 1 limonada cerezada ($15.000), 1 jugo en agua ($10.000) y 1 michelada ($2.000) = $561.000 contra $551.000 del POS. Ajuste −$10.000, CRUCE DEL 98,2%. Sin 2x1 los 27 cócteles habrían valido $972.000, así que la promoción está confirmada una vez más. 🚨🚨 ALERTA GRAVE DEL DÍA — 24 MARGARITAS CONSUMIERON 4 BOTELLAS DE TEQUILA. Son 3.000 ml para 24 tragos: 125 ML DE TEQUILA POR MARGARITA, entre dos y tres veces el trago estándar de una margarita (45 a 60 ml). Con una preparación normal, 24 margaritas deberían salir de 1,5 a 2 botellas, no de 4. SOBRAN APROXIMADAMENTE DOS BOTELLAS. 💸 Y EL IMPACTO ECONÓMICO ES SERIO: las 24 margaritas facturaron $432.000 con el 2x1, o sea $18.000 cada una. Si la botella de tequila cuesta alrededor de $90.000 (ESTIMADO — el costo real NO está documentado en el archivo y hay que confirmarlo con la factura), el tequila solo de cada margarita vale $15.000. ESO DEJA $3.000 DE MARGEN BRUTO POR MARGARITA, un 16,7%, ANTES de triple sec, limón, hielo, sal y hielo de servicio. EN LA PRÁCTICA LA MARGARITA DE MARTES SE ESTÁ VENDIENDO A COSTO O POR DEBAJO. 📌 TRES COSAS QUE HAY QUE HACER ESTA SEMANA: (1) medir el trago real de la margarita con jigger y fijar la receta por escrito; (2) conseguir la factura del tequila para saber el costo exacto por botella; (3) DECIDIR SI LA MARGARITA SIGUE EN EL 2x1 — con este consumo de tequila es el peor candidato de toda la carta para una promoción de dos por uno, y hoy fue el 89% de la coctelería del día. 🚩 BRECHA DE ESTANCO DE −$30.000: salieron 28 cervezas nacionales que a $9.000 valen $252.000 y el POS registró $222.000 de estanco. Faltan 3,3 cervezas sin facturar. Es una brecha moderada comparada con los −$94.000 del sábado 28, pero el patrón se repite: el producto sale de bodega y no aparece en la venta. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$6.297.651. CON LA CONVENCIÓN DE CAJA: +$3.160.151. ✅ RESUELTO EL 16-DIC: el cuadre del domingo 29-nov llegó y encaja perfecto. Las cuatro diferencias que yo veía en esta apertura (3 cervezas nacionales, 7 gaseosas, 1 amarillo media y 1 cigarrillos) son TODAS de ese domingo, así que EL LUNES 30 NO OPERÓ y la serie de noviembre queda completa. 💰 SOBRANTE DE $114.070. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$511.381, el mejor martes después de arriendo del archivo."
+  },
+  {
+    date: "2026-12-02", total_units: 45,
+    items: [
+      { nombre: "AGUA TONICA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "CERVEZA NACIONAL", cant: 2, precio_unit: 9000, total: 18000 },
+      { nombre: "GASEOSA", cant: 10, precio_unit: 0, total: 0 },
+      { nombre: "GINEBRA BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "K COCO LOCO", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K COSMOPOLITAN", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K DEMONIO VERDE", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K LONG ISLAND", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K MOJITO MIX", cant: 10, precio_unit: 18000, total: 180000 },
+      { nombre: "K NUBARRON", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K OLD FASHION", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "K PIÑA COLADA SIN LICOR", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K TOM COLLINS", cant: 2, precio_unit: 18000, total: 36000 },
+      { nombre: "LIMONADA CEREZADA", cant: 2, precio_unit: 15000, total: 30000 },
+      { nombre: "LIMONADA NATURAL", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "MICHELADA", cant: 1, precio_unit: 2000, total: 2000 },
+      { nombre: "TEQUILA BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "TRIPLE SEC", cant: 1, precio_unit: 0, total: 0 }
+    ],
+    nota: "🍸 MIÉRCOLES 02-DIC — VENTA $1.012.200. Neto La Sala $365.020. Cajero Manuel Rosero, sello POS 12/03/2026 00:52:17. Cuadre cerrado en CERO exacto. 🎯 EL ESTANCO CRUZA AL PESO, SIN UN SOLO PESO DE DIFERENCIA: 2 cervezas nacionales a $9.000 = $18.000 contra $18.000 del POS. CRUCE DEL 100,0%. Es el primer estanco perfecto desde hace semanas y rompe la racha de brechas (−$94.000 el 28-nov, −$30.000 el 01-dic). 📌 Pero hay que leerlo bien: cruza perfecto PORQUE CASI NO HUBO ESTANCO. $18.000 es la venta de estanco más baja del archivo para un día de operación — DOS CERVEZAS EN TODA LA NOCHE. La tónica, las 10 gaseosas, la ginebra, el tequila y el triple sec salieron a $0 como insumo de coctelería. 🍹 Y LA RAZÓN ES CLARA: HOY FUE UN DÍA DE PURA COCTELERÍA. $520.000 en 25 cócteles K, el 51% de toda la venta. Valorizada con 2x1 de miércoles: 12 parejas más 1 suelto = 13 cobros de $36.000 = $468.000, más 2 limonadas cerezadas ($30.000), 1 limonada natural ($15.000) y 1 michelada ($2.000) = $515.000 contra $520.000 del POS. Ajuste −$5.000, CRUCE DEL 99,0%. 🍃 EL K MOJITO MIX FUE EL PRODUCTO ESTRELLA: 10 unidades, el 40% de los cócteles del día. Es la mayor venta de un solo cóctel desde las 24 margaritas de ayer. 📌 Y A DIFERENCIA DE LA MARGARITA, EL MOJITO NO SE COMIÓ EL INVENTARIO: hoy solo salió 1 botella de tequila y 1 de ginebra en todo el día, contra las 4 botellas de tequila de ayer. EL MOJITO ES UN CÓCTEL MUCHO MÁS RENTABLE QUE LA MARGARITA BAJO EL 2x1 y vale la pena empujarlo los martes y miércoles en su lugar. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$6.662.671. CON LA CONVENCIÓN DE CAJA: +$3.525.171. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$179.151. Dos días seguidos cubriendo el arriendo: diciembre arranca mucho mejor que la última semana de noviembre. 💵 REAPARECE EL EFECTIVO: $6.800, pequeño pero es el primer efectivo desde el 27-nov. La tarjeta siguió siendo el 77% de la venta."
+  },
+  {
+    date: "2026-12-03", total_units: 35,
+    items: [
+      { nombre: "AGTE BOTELLA ANTIOQUEÑO", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "AMARILLO MEDIA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "CAJA DE VINO", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "CERVEZA NACIONAL", cant: 3, precio_unit: 9000, total: 27000 },
+      { nombre: "GASEOSA", cant: 11, precio_unit: 0, total: 0 },
+      { nombre: "GASEOSA 1.5", cant: 1, precio_unit: 6000, total: 6000 },
+      { nombre: "GINEBRA BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "K CONGA", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K FROZEN GRANIZADO", cant: 2, precio_unit: 36000, total: 72000 },
+      { nombre: "K LONG ISLAND", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K MARTINI DRY", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LICOR DE MANZANA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "LIMONADA CEREZADA", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "LIMONADA NATURAL", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "RON CALDAS MEDIA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "SODA ITALIANA", cant: 5, precio_unit: 15000, total: 75000 },
+      { nombre: "TEQUILA MEDIA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "TRIPLE SEC", cant: 1, precio_unit: 0, total: 0 }
+    ],
+    nota: "🍸🔑🔑 JUEVES 03-DIC — EL DÍA QUE TRAE EL DOCUMENTO QUE LLEVÁBAMOS UN MES PIDIENDO. VENTA $842.600, neto La Sala $195.230. Cajero Manuel Rosero, sello POS 12/04/2026 02:34:46. 🔑 PRIMER HALLAZGO: APARECE FÍSICAMENTE LA FACTURA DE TRASLADO A EL BÚNKER. Es la A-019178 del 12/04/2026, rotulada a mano PARA BÚNKER, con 1 AMARILLO MEDIA y 1 TEQUILA MEDIA, ambos a VALOR CERO: valor exento 0, total a cuenta 0. ES LA PRIMERA VEZ EN TODO EL ARCHIVO QUE VEMOS EL MECANISMO COMPLETO DOCUMENTADO. Explica al peso dos de las once salidas de inventario del día y confirma lo que yo había planteado como hipótesis el 27-nov: el producto que se va para El Búnker SALE DEL INVENTARIO DE LA SALA Y SE FACTURA EN CEROS, por eso nunca apareció en la venta. 📌 LO QUE ESTO SIGNIFICA PARA EL CIERRE: existe un circuito formal y repetible para los traslados entre las dos casas, pero NO TIENE PRECIO NI CONTRAPARTIDA CONTABLE. Cada traslado es mercancía que sale del activo de La Sala y entra al de El Búnker sin que nadie registre la deuda. HAY QUE PEDIR TODAS LAS FACTURAS A-0xxxxx ROTULADAS PARA BÚNKER del semestre, valorizarlas a precio de costo y llevarlas a la cuenta corriente entre las dos empresas, que ya supera los cinco millones solo con lo que hemos podido reconstruir. 🔑 SEGUNDO HALLAZGO: LA COLUMNA RES. Vr.IVA MARCÓ $100.000 Y HOY SALIÓ EXACTAMENTE UNA BOTELLA DE AGUARDIENTE ANTIOQUEÑO. Es la SEXTA observación consecutiva que encaja con la regla de $100.000 la botella y $60.000 la media, y la segunda con calce exacto de una sola unidad. LA HIPÓTESIS QUEDA CONFIRMADA: esa columna registra el aguardiente antioqueño, que por ser producto de otro departamento tiene impuesto al consumo y estampilla propios. El aguardiente Caucano nunca aparece ahí. 📌 Y NÓTESE QUE LA BOTELLA DE ANTIOQUEÑO TAMPOCO ESTÁ EN EL ESTANCO: el estanco del día fueron $33.000 y 3 cervezas nacionales ya valen $27.000. El aguardiente salió del inventario y se registró solo en la columna RES, igual que los $500.000 del 27-nov. 🍺 ESTANCO: 3 cervezas nacionales $27.000 más 1 gaseosa 1.5; el POS marcó $33.000, lo que implica $6.000 para la gaseosa 1.5. Con ese precio el estanco cuadra al peso. 🚩 PERO LA COCTELERÍA DEJA UNA BRECHA DE −$51.000, LA PRIMERA SIGNIFICATIVA EN VARIOS DÍAS. Valorizada sin 2x1, porque es jueves: 5 cócteles K a $36.000 = $180.000, más 5 sodas italianas ($75.000) y 2 limonadas ($30.000) = $285.000 contra $234.000 del POS. CRUCE DEL 82,1%. Si el par de K Frozen Granizado se hubiera cobrado con 2x1 la brecha bajaría a −$15.000 (94,0%), pero el 2x1 es de martes y miércoles. HAY DOS LECTURAS POSIBLES Y HAY QUE RESOLVERLAS CON EL DETALLE POR MESA: o se aplicó 2x1 un jueves, o hubo cócteles de cortesía facturados en ceros como el traslado al Búnker. 🆕 TRES SKU NUEVOS DE COCTELERÍA: K CONGA, K FROZEN GRANIZADO y K MARTINI DRY. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$6.857.901. CON LA CONVENCIÓN DE CAJA: +$3.720.401. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$9.361: apenas alcanza. Un jueves de $842.600 cubre su arriendo por nueve mil pesos, y eso con la cocina en su mejor mix del mes. 💰 SOBRANTE DE $35.700. ⚠️ EFECTIVO EN CERO otra vez: la tarjeta fue el 86% de la venta."
+  },
+  {
+    date: "2026-12-04", total_units: 84,
+    items: [
+      { nombre: "AGTE BOTELLA ANTIOQUEÑO", cant: 3, precio_unit: 0, total: 0 },
+      { nombre: "AGTE MEDIA ANTIOQUEÑO", cant: 1, precio_unit: 60000, total: 60000 },
+      { nombre: "AGUA", cant: 4, precio_unit: 6000, total: 24000 },
+      { nombre: "CERVEZA CORONA", cant: 2, precio_unit: 13000, total: 26000 },
+      { nombre: "CERVEZA IMPORTADA", cant: 6, precio_unit: 13000, total: 78000 },
+      { nombre: "CERVEZA NACIONAL", cant: 29, precio_unit: 9000, total: 261000 },
+      { nombre: "ELECTROLIT", cant: 1, precio_unit: 8000, total: 8000 },
+      { nombre: "GASEOSA", cant: 13, precio_unit: 0, total: 0 },
+      { nombre: "JUGO EN AGUA", cant: 2, precio_unit: 10000, total: 20000 },
+      { nombre: "JUGO MIX", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "K BLUE HAWAI", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K COCO LOCO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K FROZEN GRANIZADO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K GUAYACAN SERIO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K OLD FASHION", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LICOR DE MANZANA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "LIMONADA CEREZADA", cant: 2, precio_unit: 15000, total: 30000 },
+      { nombre: "LIMONADA DE COCO", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "LIMONADA DE HIERBABUENA", cant: 5, precio_unit: 15000, total: 75000 },
+      { nombre: "LIMONADA NATURAL", cant: 2, precio_unit: 15000, total: 30000 },
+      { nombre: "MICHELADA", cant: 2, precio_unit: 2000, total: 4000 },
+      { nombre: "RON CALDAS BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "SODA ITALIANA", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "TEQUILA BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "WHISKY COCTELERIA", cant: 1, precio_unit: 0, total: 0 }
+    ],
+    nota: "🍸 VIERNES 04-DIC — VENTA $1.755.300, EL MEJOR DÍA DESDE EL 19 DE SEPTIEMBRE Y EL MEJOR VIERNES DEL SEMESTRE. Neto La Sala $375.790. Cajero Manuel Rosero, sello POS 12/05/2026 02:43:24. Cuadre cerrado en CERO exacto. 🔑 SÉPTIMA CONFIRMACIÓN, Y LA MÁS LIMPIA, DE LA COLUMNA RES. Vr.IVA: marcó $300.000 y hoy salieron EXACTAMENTE 3 BOTELLAS DE AGUARDIENTE ANTIOQUEÑO. Tres por $100.000. La regla ya no admite duda. 🚩 PERO HAY ALGO MÁS EN ESAS TRES BOTELLAS: ENTRARON 3 Y SALIERON LAS MISMAS 3 EL MISMO DÍA, y no están en el estanco. Es idéntico al patrón de los $500.000 del 27-nov y al de las 4 botellas de tequila del 01-dic: mercancía que atraviesa la bodega sin tocar la venta. CON LA FACTURA PARA BÚNKER DE AYER EN LA MANO, LA HIPÓTESIS MÁS PROBABLE ES QUE SEA UN TRASLADO O UNA VENTA AL POR MAYOR QUE NO PASA POR EL POS COMO VENTA NORMAL. Hay que pedir la remisión de esas 3 botellas. 🎯 EL CRUCE DEL DÍA ES EXCELENTE SI SE MIRA COMBINADO: valorizando las bebidas de precio conocido —29 nacionales $261.000, 6 importadas $78.000, 2 coronas $26.000, 4 aguas $24.000, 1 Electrolit $8.000 y la media de antioqueño $60.000— más toda la coctelería —5 cócteles K a $36.000, 10 limonadas a $15.000, 1 soda italiana, 2 micheladas y 2 jugos en agua— el total valorizado da $826.000 contra $827.500 que el POS repartió entre estanco y cócteles. DIFERENCIA DE $1.500: CRUCE DEL 99,8%. 📌 PERO EL REPARTO ENTRE LAS DOS COLUMNAS ESTÁ MAL: el POS puso $571.000 en estanco y $256.500 en cócteles, cuando por producto deberían ser $457.000 y $369.000. SON UNOS $114.000 DE COCTELERÍA DIGITADOS DEL LADO DEL ESTANCO. No afecta el total ni el neto, pero sí distorsiona cualquier análisis por categoría y hay que corregirlo en el POS. 🚩 CUATRO BOTELLAS DE LICOR SALIERON A VALOR CERO —ron Caldas botella, tequila botella, licor de manzana y whisky de coctelería— para solo 5 cócteles K. Es el mismo patrón de sobreconsumo que marqué el 01-dic con las margaritas. CON 5 CÓCTELES NO SE VACÍAN CUATRO BOTELLAS: o se está sirviendo muy por encima de la receta, o esas botellas tuvieron otro destino. 🍺 33 CERVEZAS EN LA NOCHE (29 nacionales, 6 importadas, 2 coronas) y todas facturadas: NO HAY BRECHA DE ESTANCO HOY, que es la primera vez en tres viernes. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$7.233.691. CON LA CONVENCIÓN DE CAJA: +$4.096.191. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$189.921 — y limpio del movimiento de caja de $114.070 que ver en la nota de gastos, en +$303.991."
+  },
+  {
+    date: "2026-12-05", total_units: 105,
+    items: [
+      { nombre: "AGUA", cant: 1, precio_unit: 6000, total: 6000 },
+      { nombre: "CERVEZA CORONA", cant: 8, precio_unit: 13000, total: 104000 },
+      { nombre: "CERVEZA IMPORTADA", cant: 15, precio_unit: 13000, total: 195000 },
+      { nombre: "CERVEZA NACIONAL", cant: 33, precio_unit: 9000, total: 297000 },
+      { nombre: "GASEOSA", cant: 13, precio_unit: 0, total: 0 },
+      { nombre: "GASEOSA 1.5", cant: 3, precio_unit: 0, total: 0 },
+      { nombre: "GINEBRA BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "JUGO EN LECHE", cant: 4, precio_unit: 12000, total: 48000 },
+      { nombre: "K ACAPULCO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K ALEXANDER", cant: 3, precio_unit: 36000, total: 108000 },
+      { nombre: "K BLUE HAWAI", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K COCO LOCO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K CUBA LIBRE", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K DEMONIO VERDE", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K DULCE EMBRUJO", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K MOJITO", cant: 2, precio_unit: 36000, total: 72000 },
+      { nombre: "K OLD FASHION", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K ORGASMO MULTIPLE", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K PIÑA COLADA CON LICOR", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K SUEÑO ROSA", cant: 2, precio_unit: 36000, total: 72000 },
+      { nombre: "K TOM COLLINS", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LICOR DE MANZANA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "LIMONADA NATURAL", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "MICHELADA", cant: 1, precio_unit: 2000, total: 2000 },
+      { nombre: "RON CALDAS BOTELLA", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "SODA ITALIANA", cant: 4, precio_unit: 15000, total: 60000 },
+      { nombre: "TEQUILA BOTELLA", cant: 2, precio_unit: 0, total: 0 }
+    ],
+    nota: "🍸🏆 SÁBADO 05-DIC — VENTA $2.818.400, EL MEJOR DÍA DESDE EL 19 DE SEPTIEMBRE. Neto La Sala $644.290. Cajero Manuel Rosero, entregó Gustavo C., sello POS 12/06/2026 02:53:33. Cuadre cerrado en CERO exacto. 🎯 DATÁFONO CONCILIADO AL PESO: la tirilla manual da $1.872.480 en tarjetas más $72.400 de transacciones pendientes = $1.944.880 contra $1.944.200 del POS. Diferencia de $680, que es exactamente el faltante de tarjeta que el turno registró. 🍹 COCTELERÍA $733.000 CON 17 CÓCTELES K — la mayor variedad del archivo: Acapulco, Alexander (3), Blue Hawai, Coco Loco, Cuba Libre, Demonio Verde, Dulce Embrujo, Mojito (2), Old Fashion, Orgasmo Múltiple, Piña Colada con licor, Sueño Rosa (2) y Tom Collins. Valorizada sin 2x1 porque es sábado: 17 a $36.000 = $612.000, más 4 jugos en leche ($48.000), 4 sodas italianas ($60.000), 1 limonada natural ($15.000) y 1 michelada ($2.000) = $737.000 contra $733.000 del POS. CRUCE DEL 99,5%. 🔑 CORRECCIÓN DE PRECIO IMPORTANTE: la factura de muestra del día trae 1 K PIÑA COLADA CON LIC a $36.000, no a $47.000 como yo tenía registrado desde hace meses. Queda corregido: TODOS los cócteles K valen $36.000, sin excepción. La factura también confirma K SUEÑO ROSA $36.000, cerveza corona $13.000 y cerveza nacional $9.000. 🚩 BRECHA DE ESTANCO DE −$41.000. Salieron 33 nacionales ($297.000), 15 importadas ($195.000), 8 coronas ($104.000) y 1 agua ($6.000), que suman $602.000, contra $561.000 del POS. Son 4,6 cervezas sin facturar — brecha moderada para un sábado de 56 cervezas, pero es el mismo patrón de siempre. 🚩 LA COLUMNA RES. Vr.IVA MARCÓ $72.000 Y HOY NO SALIÓ UNA SOLA BOTELLA DE AGUARDIENTE. Es la tercera observación que NO encaja con la regla del antioqueño (las otras son el 13-nov con $215.000 y el 15-nov con $36.000), frente a cinco que sí encajan al peso. CONCLUSIÓN HONESTA: la regla explica bien los días de aguardiente pero NO ES UNIVERSAL. $72.000 son exactamente dos cócteles K a $36.000, así que lo más probable es que esa columna acumule el VALOR DE LO ENTREGADO SIN COBRAR —cortesías, traslados, consumo interno— y que en los días de aguardiente ese valor fueran botellas. HAY QUE PREGUNTARLE AL PROVEEDOR DEL POS QUÉ ACUMULA EXACTAMENTE ESA LÍNEA: con esa respuesta se cierra de una vez la pregunta de las cortesías no registradas, que es la misma que explica las brechas de estanco. 🚩 LA CERVEZA IMPORTADA QUEDÓ EN 1 UNIDAD: se vendieron 15 de las 16 que había. HAY QUE PEDIRLA HOY MISMO, porque el domingo es el otro día fuerte de la semana. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$7.877.981. CON LA CONVENCIÓN DE CAJA: +$4.740.481. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en +$458.421 — y limpio de los $142.000 del arreglo de la cabina de El Búnker, que no es gasto de La Sala, en +$600.421. 📌 EL FIN DE SEMANA VIERNES-SÁBADO SUMÓ $4.573.700 DE VENTA Y +$648.342 DESPUÉS DE ARRIENDO. Diciembre va muy por encima de noviembre."
+  },
+  {
+    date: "2026-12-06", total_units: 32,
+    items: [
+      { nombre: "AGUA", cant: 1, precio_unit: 6000, total: 6000 },
+      { nombre: "CERVEZA NACIONAL", cant: 12, precio_unit: 9000, total: 108000 },
+      { nombre: "CIGARRILLOS", cant: 1, precio_unit: 6000, total: 6000 },
+      { nombre: "GASEOSA", cant: 13, precio_unit: 0, total: 0 },
+      { nombre: "K PECERA LA SALA", cant: 1, precio_unit: 95000, total: 95000 },
+      { nombre: "LIMONADA DE COCO", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "LIMONADA NATURAL", cant: 1, precio_unit: 15000, total: 15000 },
+      { nombre: "MICHELADA", cant: 1, precio_unit: 2000, total: 2000 },
+      { nombre: "SODA ITALIANA", cant: 1, precio_unit: 15000, total: 15000 }
+    ],
+    nota: "🍸🚨 DOMINGO 06-DIC — EL PRIMER DÍA CON NETO NEGATIVO DESDE HACE SEMANAS: −$148.440. Venta $564.400, la más baja de diciembre. Cajero Manuel Rosero, entregó Gustavo C., sello POS 12/07/2026 00:35:19. 📌 LA CAUSA NO ES LA VENTA, SON LOS GASTOS: $317.000 sobre $564.400, el 56,2% de la venta. Y de esos, $300.000 son un solo pago. Ver la nota de gastos: es Don Luis otra vez. Sin ese pago el día habría cerrado en +$151.560. 🎯 CRUCE COMBINADO PERFECTO: 12 cervezas nacionales ($108.000), 1 agua ($6.000), 1 pecera La Sala ($95.000), 2 limonadas ($30.000), 1 soda italiana ($15.000) y 1 michelada ($2.000) suman $256.000 contra los $256.000 que el POS repartió entre estanco ($120.000) y cócteles ($136.000). CERO DIFERENCIA. Solo hay un desvío de clasificación de $6.000 entre las dos columnas, que corresponde al paquete de cigarrillos. NO HAY BRECHA DE ESTANCO HOY. 🍹 Coctelería muy floja: 1 pecera y 4 preparados sueltos. Es domingo y se nota. 💳 DATÁFONO: la tirilla manual se lee ambigua en el primer dígito, pero la aritmética la resuelve — el total fue $384.400 contra $382.400 del POS, diferencia de $2.000, que es exactamente el faltante de tarjeta que el turno registró. Conciliación correcta. ✅ LA COLUMNA RES. Vr.IVA MARCÓ CERO Y HOY NO SALIÓ AGUARDIENTE. Es consistente con la regla del antioqueño y la refuerza: con el 01-dic, el 02-dic y hoy ya son tres días seguidos de cero aguardiente y cero en la columna. La regla encaja ahora en 10 de 13 observaciones; los únicos días que no cuadran son el 13-nov, el 15-nov y el 05-dic. 🚩 EL SOBRANTE FUE DE $265.000, el más grande de diciembre, y no se repuso. Con una venta de $564.400 y cero efectivo registrado, eso significa que entró bastante más plata al cajón de la que el POS reconoció como efectivo. HAY QUE CONTAR LA CAJA. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$7.729.541. CON LA CONVENCIÓN DE CAJA: +$4.592.041. ⚖️ Con el arriendo prorrateado de $185.869 el día cierra en −$334.309. 📌 BALANCE DE LA SEMANA COMPLETA (martes 01 a domingo 06): $7.892.700 de venta y +$1.106.311 de neto POS, es decir +$991 después de repartir el arriendo de los seis días. LA SEMANA CUBRIÓ SUS COSTOS FIJOS POR NOVECIENTOS NOVENTA Y UN PESOS. Y eso incluyendo $142.000 de gastos del Búnker y $300.000 a un proveedor que no entregó mercancía: sin esos dos, la semana habría cerrado en +$443.000. EL NEGOCIO NO TIENE UN PROBLEMA DE VENTA, TIENE UN PROBLEMA DE FUGAS."
+  },
+  {
+    date: "2026-12-07", total_units: 27,
+    items: [
+      { nombre: "AGTE MEDIA CAUCANO", cant: 1, precio_unit: 0, total: 0 },
+      { nombre: "CERVEZA CORONA", cant: 2, precio_unit: 13000, total: 26000 },
+      { nombre: "CERVEZA NACIONAL", cant: 6, precio_unit: 9000, total: 54000 },
+      { nombre: "GASEOSA", cant: 7, precio_unit: 0, total: 0 },
+      { nombre: "K CUBA LIBRE", cant: 2, precio_unit: 36000, total: 72000 },
+      { nombre: "K MARGARITA", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "K MOJITO MIX", cant: 2, precio_unit: 36000, total: 72000 },
+      { nombre: "K TEQUILA SUNRISE", cant: 1, precio_unit: 36000, total: 36000 },
+      { nombre: "LIMONADA NATURAL", cant: 2, precio_unit: 15000, total: 30000 },
+      { nombre: "MICHELADA", cant: 2, precio_unit: 2000, total: 4000 },
+      { nombre: "TEQUILA ML", cant: 1, precio_unit: 0, total: 0 }
+    ],
+    nota: "🍸 LUNES 07-DIC — VENTA $521.400, la más baja de diciembre. Neto La Sala $156.310. Cajero Manuel Rosero, entregó Gustavo C., sello POS 12/08/2026 01:42:46. 📌 LUNES OPERANDO, que en el archivo es excepcional. Con $521.400 de venta y la nómina en $130.000, el día se sostiene, pero con el arriendo prorrateado de $185.869 cierra en −$29.559. UN LUNES A ESTE NIVEL NO PAGA SU PROPIO DÍA. ✅✅ DATÁFONO CONCILIADO AL PESO Y FALTANTE DE TARJETA EN CERO: $491.400 contra $491.400 del POS, sin una sola transacción pendiente. Es el primer día de diciembre con diferencia exactamente cero y el mejor cierre de datáfono del mes. 🔑 LA COLUMNA RES. Vr.IVA MARCÓ $60.000 Y HOY SALIÓ EXACTAMENTE UNA MEDIA DE AGUARDIENTE — PERO CAUCANO, NO ANTIOQUEÑO. ESO OBLIGA A REFINAR LA REGLA, Y PARA BIEN: la columna NO es exclusiva del antioqueño, registra EL AGUARDIENTE QUE SALE SIN PASAR POR LA VENTA, sea de la marca que sea, valorizado a $100.000 la botella y $60.000 la media. La prueba de hoy es limpia: la media de caucano salió del inventario y NO está en el estanco, porque los $55.000 del estanco apenas alcanzan para las 6 cervezas nacionales. 📌 CON ESTO LA REGLA ENCAJA EN 11 DE 14 OBSERVACIONES. Quedan sin explicar solo el 13-nov ($215.000), el 15-nov ($36.000) y el 05-dic ($72.000). Y SIGUE EN PIE LA PREGUNTA DE FONDO: ¿a dónde va ese aguardiente? En siete días de diciembre la columna acumula $460.000 —una media hoy, tres botellas el viernes 4, una el jueves 3 y $72.000 el sábado 5— que salieron de la bodega sin generar venta. HAY QUE PEDIRLE AL PROVEEDOR DEL POS LA DEFINICIÓN EXACTA DE ESA LÍNEA. Es la pregunta más rentable que queda abierta. 🚩 BRECHA DE ESTANCO DE −$25.000: salieron 6 cervezas nacionales ($54.000) y 2 coronas ($26.000), que suman $80.000, contra $55.000 del POS. LAS DOS CORONAS PRÁCTICAMENTE NO SE FACTURARON. 🍹 Coctelería $242.000 con 6 cócteles K: valorizada a $36.000 cada uno ($216.000) más 2 limonadas naturales ($30.000) y 2 micheladas ($4.000) da $250.000 contra $242.000 del POS. Ajuste −$8.000, CRUCE DEL 96,8%. 🚩 El 2x1 es de martes y miércoles, así que hoy no aplica, y los números lo confirman: con 2x1 la coctelería habría valido $144.000, muy por debajo de lo facturado. 💰 SOBRANTE DE $131.000 sin reponer. CON EL DOMINGO ($265.000) SON $396.000 DE SOBRANTE EN DOS DÍAS Y CERO EFECTIVO DECLARADO EN AMBOS. Eso ya no es ruido: es plata entrando al cajón que el POS no reconoce. EL CONTEO FÍSICO DE LA CAJA NO PUEDE ESPERAR MÁS. 📊 NETO ACUMULADO POS DESDE EL PUNTO CERO: +$7.885.851. CON LA CONVENCIÓN DE CAJA: +$4.748.351. 📌 CIERRE DE LA PRIMERA SEMANA DE DICIEMBRE (01 al 07): $9.014.500 DE VENTA Y +$2.285.450 DE NETO POS, que después de repartir el arriendo de los siete días deja +$984.367. ES UNA BUENA SEMANA EN VENTA —muy por encima de la última de noviembre— PERO EL RESULTADO SE LO COMIERON TRES COSAS: el 80/20 ($2.351.360), los $300.000 a Don Luis sin mercancía y los $142.000 de gastos de El Búnker. SIN ESAS TRES FUGAS LA SEMANA HABRÍA SIDO EXCELENTE."
   }
 ];
 
@@ -21364,6 +21777,462 @@ const PRELOADED_INVENTARIOS = [
       { nombre: "OLD PAR MEDIA", saldo: 1 }
     ],
     nota: "📦🎉 SÁBADO 28-NOV — ✅ CRUCE 14/14 PERFECTO Y EL REABASTECIMIENTO MÁS GRANDE DEL ARCHIVO. REGLA DE JUANMA APLICADA A LAS DOS COLUMNAS. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del 27-nov en las 51 referencias. ✅ LAS 14 SALIDAS CUADRAN AL PESO contra la tirilla de bar: agua 2, corona 1, importada 6, nacional 16, Electrolit 2, gaseosa 17, gaseosa 1.5 2, ginebra botella 1, licor de menta 1, ron Caldas botella 2, tequila botella 1, tequila media 1, triple sec 1 y whisky de coctelería 1. 📥📥 ENTRARON 182 UNIDADES EN UN SOLO DÍA: 114 cervezas nacionales, 30 gaseosas, 24 cervezas importadas, 6 aguas tónicas, 3 aguardientes botella antioqueño, 1 caja de vino, 1 ginebra botella, 1 licor de menta, 1 ron Caldas media, 1 triple sec y 1 whisky de coctelería. SE HIZO EL PEDIDO COMPLETO que quedó recomendado ayer, y se hizo a tiempo: el aguardiente antioqueño pasó de 1 a 4 botellas antes del sábado y el estanco de cerveza quedó en 185 nacionales y 22 importadas, el stock más alto del mes. EXCELENTE REACCIÓN DEL EQUIPO. 📄 SOPORTE PARCIAL: la factura de Cervezas y Cervezas Ltda POE 67427 cubre 60 unidades (1 canasta Club Colombia Dorada 330x30 por $87.500 y 1 canasta Poker 330x30 por $66.800, total $154.300), que están en los gastos de caja del día. LAS OTRAS 78 CERVEZAS NO TIENEN FACTURA HOY y lo más probable es que sean entrega contra el pedido de Bavaria ya pagado el 14-nov ($839.000 por 192 unidades). CONFIRMAR CONTRA LA REMISIÓN: entre el 27 y el 28 llegaron 144 nacionales y 24 importadas, así que el pedido de Bavaria debería estar casi agotado. 💰 DATO DE COSTO NUEVO Y MUY IMPORTANTE: la factura de hoy da $2.917 por botella de Club Colombia Dorada y $2.227 por Poker, un promedio de $2.572 la unidad. ESO CONTRADICE EL COSTO DE $4.370 que yo había derivado de la factura Bavaria del 14-nov, lo que significa que aquella factura incluía más productos que las 192 cervezas o unidades de otro formato. CON EL COSTO REAL DE $2.572 Y PRECIO DE CARTA DE $9.000, EL MARGEN BRUTO DE LA CERVEZA NACIONAL ES DEL 71%, no del 51% que yo venía estimando. Hay que rehacer el margen de estanco con este dato. 🚩 PERO ESO AGRANDA EL PROBLEMA DE LA BRECHA: las 10,4 cervezas no facturadas de hoy valen $94.000 en carta y solo $27.000 a costo, es decir que LA PÉRDIDA ES DE $67.000 DE MARGEN EN UNA SOLA NOCHE. 🚩 SE AGOTARON HOY el ron Caldas botella y el tequila botella, y quedan en una sola unidad el Electrolit, la ginebra botella y el tequila media. El licor fuerte sigue corto aunque el estanco de cerveza esté lleno. 📌 EL TRAMO FINAL DE LA TIRILLA (de vodka Absolut en adelante) vuelve a leerse ambiguo, igual que el 25 y el 26. Recalculé todo el tramo por apertura más entradas menos salidas, que no admite otra lectura, y la apertura del 29-nov lo confirmará. ES EL DÉCIMO EPISODIO: EL ESCALAMIENTO AL PROVEEDOR DEL POS YA NO PUEDE ESPERAR MÁS."
+  },
+  {
+    date: "2026-11-29",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 4 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 5 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 4 },
+      { nombre: "AGUA", saldo: 18 },
+      { nombre: "AGUA TONICA", saldo: 12 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 2 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 2 },
+      { nombre: "CERVEZA CORONA", saldo: 20 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 22 },
+      { nombre: "CERVEZA NACIONAL", saldo: 182 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 1 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 65 },
+      { nombre: "GASEOSA 1.5", saldo: 16 },
+      { nombre: "GINEBRA BOTELLA", saldo: 1 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 0 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 4 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 0 },
+      { nombre: "RON CALDAS MED", saldo: 1 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 1 },
+      { nombre: "TEQUILA ML", saldo: 0 },
+      { nombre: "TRIPLE SEC", saldo: 0 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦🎯 DOMINGO 29-NOV — TIRILLA LIMPIA EN LAS DOS COLUMNAS, CRUCE 4/4 PERFECTO Y, SOBRE TODO, LA PIEZA QUE CIERRA NOVIEMBRE. 📌 LAS TIRILLAS DE INVENTARIO SON LA PRUEBA DE LA FECHA: dicen DOMINGO 29/NOV/2026, mientras las notas manuscritas del turno dicen 28/nov por error. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del sábado 28-nov en las 51 referencias. 🎯🎯 Y LA FINAL COINCIDE EXACTO CON LA APERTURA DEL MARTES 01-DIC, TAMBIÉN EN LAS 51 REFERENCIAS. Eso resuelve el hueco que llevábamos señalando desde el 01-dic: las cuatro diferencias que yo había atribuido al 29 Y al 30 —cerveza nacional 185→182, gaseosa 72→65, amarillo media 3→2 y cigarrillos 1→0— son TODAS de este domingo. EL LUNES 30 DE NOVIEMBRE NO OPERÓ. La cadena de inventario queda sellada y continua desde el 30 de marzo hasta el 7 de diciembre, sin un solo día sin explicar. ✅ LAS 4 SALIDAS CUADRAN AL PESO contra la tirilla de bar: amarillo media 3→2, cerveza nacional 185→182 (3), cigarrillos 1→0 y gaseosa 72→65 (7). 📌 SIN ENTRADAS, coherente con un domingo de bajo movimiento después del reabastecimiento masivo del sábado 28 (182 unidades). 📌 El amarillo media salió sin aparecer en el estanco, igual que el aguardiente de varios días de diciembre: es el mismo patrón de licor que sale de bodega sin generar venta registrada."
+  },
+  {
+    date: "2026-12-01",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 4 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 5 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 4 },
+      { nombre: "AGUA", saldo: 18 },
+      { nombre: "AGUA TONICA", saldo: 12 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 2 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 2 },
+      { nombre: "CERVEZA CORONA", saldo: 20 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 22 },
+      { nombre: "CERVEZA NACIONAL", saldo: 154 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 1 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 60 },
+      { nombre: "GASEOSA 1.5", saldo: 16 },
+      { nombre: "GINEBRA BOTELLA", saldo: 1 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 0 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 4 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 0 },
+      { nombre: "RON CALDAS MED", saldo: 1 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 1 },
+      { nombre: "TEQUILA ML", saldo: 0 },
+      { nombre: "TRIPLE SEC", saldo: 0 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦🚩 MARTES 01-DIC — ✅ CRUCE 3/3 PERFECTO, PERO LA TIRILLA FINAL VIENE CORRIDA. LA REGLA DE JUANMA ES LO QUE SALVÓ ESTE DÍA. ✅ LA INICIAL ESTÁ LIMPIA en las 51 referencias. Coincide con mi cierre del 28-nov salvo cuatro movimientos: cerveza nacional 185→182, gaseosa 72→65, amarillo media 3→2 y cigarrillos 1→0. RESUELTO EL 16-DIC: los cuatro son del domingo 29-nov, cuyo cuadre ya está en el archivo; el lunes 30 no operó. Además confirma en 4 el aguardiente antioqueño, con las tres botellas que entraron el 28. Son movimientos pequeños y coherentes con dos días flojos o uno cerrado. 🚩 LA COLUMNA FINAL ESTÁ DESPLAZADA UNA FILA HACIA ARRIBA A PARTIR DE RON CALDAS BOT, y arrastra las 19 referencias siguientes hasta el final de la lista, donde el Old Par media se queda sin valor. LA PRUEBA ARITMÉTICA ES CONCLUYENTE: tal como viene impresa, el ron Caldas botella pasaría de 0 a 1, el Ron DL de 4 a 13 y el Smirnoff de 13 a 0, TODOS CON ENTRADAS Y SALIDAS EN CERO, lo cual es imposible. Corriendo cada valor una fila hacia abajo, las 19 referencias cuadran exactas contra su propia apertura, sin una sola excepción. Registro los saldos corregidos. 🔑 Y HOY HAY UNA SEGUNDA PRUEBA, INDEPENDIENTE, QUE NO TENÍAMOS EN LOS EPISODIOS ANTERIORES: la fila impresa como SMIRNOFF BOT trae Ent 4 y Sal 4. Corrida una fila hacia abajo, esos movimientos pertenecen al TEQUILA BOTELLA — y la tirilla de bar registra EXACTAMENTE 4 TEQUILA BOTELLA de salida. EL DESPLAZAMIENTO QUEDA CONFIRMADO POR UN DOCUMENTO DISTINTO DEL QUE LO CONTIENE. ⚠️ ES EL UNDÉCIMO EPISODIO DE TIRILLA DEFECTUOSA y el cuarto en el tramo final de la lista. El escalamiento al proveedor del POS lleva tres semanas pendiente y ya hay evidencia de sobra: las tirillas del 25, 26 y 28 de noviembre y la de hoy muestran el mismo defecto reproducible. Mientras no se corrija, CADA CONTEO DEL TRAMO FINAL HAY QUE RECALCULARLO A MANO, y basta un día sin revisar para dar por perdido inventario que está en la bodega, o al revés. ✅ LAS 3 SALIDAS CUADRAN AL PESO contra la tirilla de bar: cerveza nacional 182→154 (28), gaseosa 65→60 (5) y tequila botella con 4 de entrada y 4 de salida, saldo 0. 🚩🚩 Y AHÍ ESTÁ EL OTRO PROBLEMA DEL DÍA: ENTRARON 4 BOTELLAS DE TEQUILA SIN NINGÚN SOPORTE DE PAGO. Los gastos de caja del día fueron $7.870 —comida y faltante de tarjeta— y no hay transferencia ni factura registrada. Esas 4 botellas valen del orden de $360.000 a costo estimado y $780.000 a precio de carta. HAY QUE UBICAR LA FACTURA O LA REMISIÓN, y descartar que sea un traslado desde El Búnker: si lo es, entra a la cuenta corriente entre las dos casas, que ya pasa de cinco millones sin formalizar. 🚩 EL ESTANCO DE LICOR FUERTE SIGUE MUY CORTO: tequila botella, ron Caldas botella, triple sec, whisky de coctelería, las dos Vodka Absolut, Smirnoff botella y el aguardiente Real quedaron en CERO, y en una sola unidad la ginebra botella, el tequila media, el ron Caldas media, el Electrolit y el Red Bull. Son 18 referencias agotadas sobre 51, el 35% de la carta de licores. CON LA COCTELERÍA FACTURANDO $551.000 UN MARTES, ESTE DESABASTECIMIENTO YA ESTÁ COSTANDO VENTA."
+  },
+  {
+    date: "2026-12-02",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 4 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 5 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 4 },
+      { nombre: "AGUA", saldo: 18 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 2 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 2 },
+      { nombre: "CERVEZA CORONA", saldo: 20 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 22 },
+      { nombre: "CERVEZA NACIONAL", saldo: 152 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 1 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 50 },
+      { nombre: "GASEOSA 1.5", saldo: 16 },
+      { nombre: "GINEBRA BOTELLA", saldo: 2 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 0 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 4 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 0 },
+      { nombre: "RON CALDAS MED", saldo: 1 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 3 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 1 },
+      { nombre: "TEQUILA ML", saldo: 0 },
+      { nombre: "TRIPLE SEC", saldo: 0 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦🏆 MIÉRCOLES 02-DIC — ✅ TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 6/6 PERFECTO. Revisé inicial y final en detalle: NINGUNA VIENE CORRIDA y el tramo final imprime bien, así que el defecto del POS no se repitió hoy. 🏆 Y LO MÁS IMPORTANTE: LA APERTURA DE HOY VALIDA AL 100% MI CORRECCIÓN DE AYER. Las 19 referencias que el 01-dic venían desplazadas —ron Caldas botella y media, Ron DL, Smirnoff y Smirnoff botella, las cuatro presentaciones de tequila, triple sec, vino botella y Casillero, las dos Vodka Absolut, Vodka DL, las dos Buchanans, whisky de coctelería y los dos Old Par— abren hoy EXACTAMENTE en los valores que yo recalculé, no en los que venían impresos. Es la cuarta validación consecutiva de la regla de Juanma y confirma que el procedimiento de recálculo por apertura más entradas menos salidas es confiable. ✅ LAS 6 SALIDAS CUADRAN AL PESO contra la tirilla de bar: agua tónica 12→11, cerveza nacional 154→152 (2), gaseosa 60→50 (10), ginebra botella 1 de salida, tequila botella 1 de salida y triple sec 1 de salida. 📥 ENTRARON 7 UNIDADES: 4 TEQUILA BOTELLA, 2 GINEBRA BOTELLA y 1 TRIPLE SEC. El tequila pasa de 0 a 3 después de la salida del día y la ginebra de 1 a 2. Se repuso justo lo que se agotó ayer, que es buena reacción. 🚩🚩 PERO SEGUNDO DÍA CONSECUTIVO CON TEQUILA ENTRANDO SIN SOPORTE DE PAGO. Los gastos de caja de hoy son comida, faltante de tarjeta y el bulto de limón: NO HAY FACTURA NI TRANSFERENCIA por las 4 botellas de tequila, las 2 de ginebra ni el triple sec. EN DOS DÍAS HAN ENTRADO 8 BOTELLAS DE TEQUILA, 2 DE GINEBRA Y 1 TRIPLE SEC SIN UN SOLO DOCUMENTO QUE LAS RESPALDE. A precio de carta son del orden de $1.800.000 de mercancía; a costo estimado, por encima de $800.000. ESTO HAY QUE RESOLVERLO ANTES DE SEGUIR: o aparece la factura del proveedor, o es un traslado desde El Búnker que debe entrar a la cuenta corriente entre las dos casas, o hay una compra pagada por fuera de la caja que nadie está registrando. Las tres posibilidades tienen consecuencias distintas y ninguna se puede dejar abierta en el cierre de diciembre. 🚩 EL ESTANCO DE LICOR FUERTE SIGUE CORTO aunque mejoró algo: siguen en CERO el aguardiente Real, amareto, cachaza, crema de whisky, Dry Martini, ginebra ML, licor de café, ron Caldas botella, Smirnoff botella, tequila litro, tequila ML, triple sec, Vino Casillero, las dos Vodka Absolut, Buchanans media y el whisky de coctelería — 17 referencias sobre 51. Y quedan en una sola unidad el Electrolit, el Red Bull, el ron Caldas media, el tequila media y el licor de menta."
+  },
+  {
+    date: "2026-12-03",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 3 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 5 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 4 },
+      { nombre: "AGUA", saldo: 18 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 1 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 1 },
+      { nombre: "CERVEZA CORONA", saldo: 20 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 22 },
+      { nombre: "CERVEZA NACIONAL", saldo: 149 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 1 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 39 },
+      { nombre: "GASEOSA 1.5", saldo: 15 },
+      { nombre: "GINEBRA BOTELLA", saldo: 1 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 2 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 5 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 0 },
+      { nombre: "RON CALDAS MED", saldo: 0 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 3 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 0 },
+      { nombre: "TEQUILA ML", saldo: 4 },
+      { nombre: "TRIPLE SEC", saldo: 2 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦✅ JUEVES 03-DIC — TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 11/11 PERFECTO, EL DÍA DE MÁS REFERENCIAS CRUZADAS DE DICIEMBRE. Revisé inicial y final en detalle siguiendo la regla: ninguna viene corrida y el tramo final, que es donde se dispara el defecto del POS, imprime bien por segundo día consecutivo. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del 02-dic en las 51 referencias. ✅ LAS 11 SALIDAS CUADRAN AL PESO contra la tirilla de bar: aguardiente botella antioqueño 4→3, amarillo media 2→1, caja de vino 2→1, cerveza nacional 152→149 (3), gaseosa 50→39 (11), gaseosa 1.5 16→15, ginebra botella 2→1, licor de manzana 1 de salida, ron Caldas media 1→0, tequila media 1→0 y triple sec 1 de salida. 🔑 DOS DE ESAS SALIDAS TIENEN NOMBRE Y APELLIDO HOY: el AMARILLO MEDIA y el TEQUILA MEDIA salieron en la factura A-019178, rotulada a mano PARA BÚNKER y emitida en CEROS. Es la primera vez en el archivo que un traslado entre las dos casas aparece documentado. Ver la nota de bar. 📥 ENTRARON 11 UNIDADES, TODAS DE INSUMO DE COCTELERÍA: 4 TEQUILA ML, 3 TRIPLE SEC, 2 GINEBRA ML y 2 LICOR DE MANZANA. Es una reposición sensata: el tequila ML y el triple sec son la base de las margaritas y llevaban semanas en cero. 🚩 PERO ES EL TERCER DÍA CONSECUTIVO CON MERCANCÍA ENTRANDO SIN NINGÚN SOPORTE DE PAGO. Los gastos de caja del día fueron $20.500 —comida y faltante de tarjeta— y no hay factura ni transferencia. EL ACUMULADO DE TRES DÍAS YA ES SERIO: 8 botellas de tequila, 4 tequila ML, 4 triple sec, 4 ginebra botella y ML, 2 licor de manzana. Son del orden de $2.000.000 a precio de carta que entraron a la bodega sin un solo documento. HAY QUE EXIGIR LA FACTURA ANTES DEL CIERRE DE DICIEMBRE, y si la mercancía viene de El Búnker, valorizarla y llevarla a la cuenta corriente entre las dos empresas — igual que los traslados que salen. 📌 SE AGOTARON HOY el ron Caldas media y el tequila media, este último por el traslado al Búnker. Siguen en cero 16 referencias sobre 51 y quedan en una sola unidad el Electrolit, el Red Bull, la ginebra botella, el licor de menta y el amarillo media."
+  },
+  {
+    date: "2026-12-04",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 3 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 4 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 6 },
+      { nombre: "AGUA", saldo: 14 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 1 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 1 },
+      { nombre: "CERVEZA CORONA", saldo: 18 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 16 },
+      { nombre: "CERVEZA NACIONAL", saldo: 120 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 0 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 56 },
+      { nombre: "GASEOSA 1.5", saldo: 15 },
+      { nombre: "GINEBRA BOTELLA", saldo: 1 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 2 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 4 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 0 },
+      { nombre: "RON CALDAS MED", saldo: 0 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 2 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 0 },
+      { nombre: "TEQUILA ML", saldo: 4 },
+      { nombre: "TRIPLE SEC", saldo: 2 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦✅ VIERNES 04-DIC — TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 12/12 PERFECTO, el día de más referencias cruzadas de diciembre. Revisé inicial y final en detalle: ninguna viene corrida y el tramo final imprime bien por tercer día consecutivo. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del 03-dic en las 51 referencias. ✅ LAS 12 SALIDAS CUADRAN AL PESO contra la tirilla de bar: aguardiente botella antioqueño 3, aguardiente media antioqueño 1, agua 4, corona 2, importada 6, nacional 29, Electrolit 1, gaseosa 13, licor de manzana 1, ron Caldas botella 1, tequila botella 1 y whisky de coctelería 1. 📥 ENTRARON 37 UNIDADES: 30 GASEOSAS, 3 AGUARDIENTE BOTELLA ANTIOQUEÑO, 2 AGUARDIENTE MEDIA CAUCANO, 1 RON CALDAS BOTELLA y 1 WHISKY DE COCTELERÍA. 🚩 TRES DE ESAS ENTRADAS MERECEN ATENCIÓN PORQUE ENTRARON Y SALIERON EL MISMO DÍA: las 3 botellas de aguardiente antioqueño (que además son los $300.000 de la columna RES), el ron Caldas botella y el whisky de coctelería. Mercancía que atraviesa la bodega en el mismo turno normalmente es un traslado o un pedido especial, no venta de salón. Ver la nota de bar. ✅ Y HOY SÍ HAY SOPORTE PARCIAL, QUE ES UNA MEJORA REAL FRENTE A LOS TRES DÍAS ANTERIORES: la factura de Licores Junior Premium FJ3C103669 del 02-dic por 1 TRIPLE SEC TRES PLUMAS 700cc a $51.400 está pagada en los gastos de hoy. ES EL PRIMER COSTO UNITARIO DOCUMENTADO DEL TRIPLE SEC en todo el archivo. 🚩 Pero cubre solo 1 de los 3 triple sec que entraron ayer, y no cubre nada del aguardiente, el ron ni el whisky de hoy. EL PENDIENTE DE SOPORTE SIGUE ABIERTO Y YA ACUMULA CUATRO DÍAS. 🚩 SE AGOTÓ EL ELECTROLIT (1→0) y siguen en cero el ron Caldas en sus dos presentaciones, el tequila media, el Buchanans media y el whisky de coctelería. Son 17 referencias en cero sobre 51. ✅ EL ESTANCO DE CERVEZA QUEDÓ BIEN SURTIDO para el fin de semana: 120 nacionales, 18 coronas y 16 importadas, más 56 gaseosas tras la entrada de 30. Con 33 cervezas vendidas hoy, hay stock para el sábado sin apuros."
+  },
+  {
+    date: "2026-12-05",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 3 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 4 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 6 },
+      { nombre: "AGUA", saldo: 13 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 1 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 1 },
+      { nombre: "CERVEZA CORONA", saldo: 10 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 1 },
+      { nombre: "CERVEZA NACIONAL", saldo: 87 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 4 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 77 },
+      { nombre: "GASEOSA 1.5", saldo: 12 },
+      { nombre: "GINEBRA BOTELLA", saldo: 0 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 2 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 3 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 1 },
+      { nombre: "RON CALDAS MED", saldo: 2 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 0 },
+      { nombre: "TEQUILA ML", saldo: 4 },
+      { nombre: "TRIPLE SEC", saldo: 2 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦✅ SÁBADO 05-DIC — TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 10/10 PERFECTO, en el día de mayor movimiento del mes. Revisé inicial y final en detalle: ninguna viene corrida y el tramo final imprime bien por cuarto día consecutivo. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del 04-dic en las 51 referencias. ✅ LAS 10 SALIDAS CUADRAN AL PESO contra la tirilla de bar: agua 14→13, corona 18→10 (8), importada 16→1 (15), nacional 120→87 (33), gaseosa 13 de salida, gaseosa 1.5 15→12 (3), ginebra botella 1→0, licor de manzana 4→3, ron Caldas botella 1 de salida y tequila botella 2→0. 📥 ENTRARON 41 UNIDADES: 34 GASEOSAS, 4 ELECTROLIT, 2 RON CALDAS BOTELLA y 2 RON CALDAS MEDIA. 📌 CORRECCIÓN APLICADA EL 06-DIC: la tirilla imprimió 1 entrada de ron Caldas media, pero la apertura del domingo abre en 2, así que las entradas fueron 2. Corregido por la regla del archivo: la apertura del día siguiente es la autoridad. 🚨 ALERTA DE ABASTECIMIENTO PARA EL DOMINGO: LA CERVEZA IMPORTADA QUEDÓ EN UNA SOLA UNIDAD tras vender 15 en la noche, y la corona bajó de 18 a 10. SE AGOTARON la ginebra botella y el tequila botella. Con 56 cervezas vendidas hoy y el domingo por delante, HAY QUE PEDIR IMPORTADA Y CORONA DE INMEDIATO. ✅✅ Y LA BUENA NOTICIA DEL DÍA: APARECIÓ EL SOPORTE QUE FALTABA DESDE EL 02-DIC. La factura de D1 SAS del 02/12/2026 a las 18:39, por $289.700, está pagada en los gastos de hoy y cubre exactamente 4 TEQUILA NEWTO a $49.950 y 2 GINEBRA DAFNE a $44.950 — que son las 4 botellas de tequila y las 2 de ginebra que entraron al inventario el 02-dic sin respaldo. EL PENDIENTE QUEDA CERRADO. 🔑 Y LA FACTURA TRAE EL DATO MÁS VALIOSO DE LA SEMANA: EL COSTO REAL DEL TEQUILA ES $49.950 LA BOTELLA, no los $90.000 que yo había estimado el 01-dic. La ginebra cuesta $44.950. Con esto hay que RECALCULAR la alerta de las margaritas: ver la nota de gastos. 📌 El impuesto al consumo de licores de esa factura fue $118.190 sobre $289.700, es decir el 41% del valor. Es un dato relevante para el cierre fiscal y conviene tenerlo presente al negociar precios de carta. 🚩 Siguen sin soporte las 3 botellas de aguardiente antioqueño del 04-dic, el ron Caldas y el whisky de coctelería de ese día, y los 2 triple sec del 03-dic. El pendiente se redujo pero no está cerrado."
+  },
+  {
+    date: "2026-12-06",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 3 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 4 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 6 },
+      { nombre: "AGUA", saldo: 12 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 1 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 1 },
+      { nombre: "CERVEZA CORONA", saldo: 10 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 1 },
+      { nombre: "CERVEZA NACIONAL", saldo: 75 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 4 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 64 },
+      { nombre: "GASEOSA 1.5", saldo: 12 },
+      { nombre: "GINEBRA BOTELLA", saldo: 0 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 2 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 3 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 1 },
+      { nombre: "RON CALDAS MED", saldo: 2 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 0 },
+      { nombre: "TEQUILA ML", saldo: 4 },
+      { nombre: "TRIPLE SEC", saldo: 2 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦✅ DOMINGO 06-DIC — TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 4/4 PERFECTO. Revisé inicial y final en detalle: ninguna viene corrida, quinto día consecutivo sin el defecto del tramo final. 📌 UNA CORRECCIÓN QUE LA APERTURA DE HOY OBLIGA A HACER: el RON CALDAS MEDIA abre en 2 y yo había cerrado el sábado en 1. La tirilla del 05-dic imprimió 1 entrada cuando fueron 2. APLICO LA REGLA DEL ARCHIVO —la apertura del día siguiente es la autoridad— y dejo corregido el cierre del sábado en 2. Las otras 50 referencias coinciden exacto. ✅ LAS 4 SALIDAS CUADRAN AL PESO contra la tirilla de bar: agua 13→12, cerveza nacional 87→75 (12), gaseosa 77→64 (13) y cigarrillos con 1 de entrada y 1 de salida. 🚨🚨 Y LA ALERTA GRAVE DEL DÍA ESTÁ JUSTO EN LO QUE NO SE MOVIÓ: SE PAGARON $300.000 A DON LUIS Y NO ENTRÓ UNA SOLA BOTELLA. El Ron DL sigue en 4, el ron Caldas botella en 1 y la media en 2, exactamente igual que ayer. ES LA TERCERA VEZ QUE PASA LO MISMO CON EL MISMO PROVEEDOR. Ver la nota de gastos. 🚩 EL ESTANCO DE CERVEZA IMPORTADA SIGUE EN 1 UNIDAD, segundo día consecutivo, y no se pidió. La corona se quedó en 10 y la nacional bajó a 75. CON LA SEMANA QUE VIENE Y DICIEMBRE EN CURSO, HAY QUE HACER PEDIDO DE CERVEZA IMPORTADA Y CORONA ANTES DEL JUEVES. 📌 Siguen en cero 17 referencias sobre 51, entre ellas el tequila en sus cuatro presentaciones salvo el ML, la ginebra botella, el Buchanans media y el whisky de coctelería."
+  },
+  {
+    date: "2026-12-07",
+    items: [
+      { nombre: "AGT BOTLLA ANQUEÑ", saldo: 3 },
+      { nombre: "AGT BOTLLA CAUCANO", saldo: 6 },
+      { nombre: "AGT BOTELLA REAL", saldo: 0 },
+      { nombre: "AGT MEDIA ANQUEÑO", saldo: 4 },
+      { nombre: "AGT MEDIA CAUCANO", saldo: 5 },
+      { nombre: "AGUA", saldo: 12 },
+      { nombre: "AGUA TONICA", saldo: 11 },
+      { nombre: "AMARETO", saldo: 0 },
+      { nombre: "AMARILLO BOTELLA", saldo: 2 },
+      { nombre: "AMARILLO MEDIA", saldo: 1 },
+      { nombre: "CACHAZA", saldo: 0 },
+      { nombre: "CAJA DE VINO", saldo: 1 },
+      { nombre: "CERVEZA CORONA", saldo: 8 },
+      { nombre: "CERVEZA IMPORTADA", saldo: 1 },
+      { nombre: "CERVEZA NACIONAL", saldo: 69 },
+      { nombre: "CHICLETS", saldo: 0 },
+      { nombre: "CIGARRILLOS", saldo: 0 },
+      { nombre: "CREMA DE WHISKY", saldo: 0 },
+      { nombre: "CURAZAO AZUL", saldo: 2 },
+      { nombre: "DRY MARTINI", saldo: 0 },
+      { nombre: "ELECTROLIT", saldo: 4 },
+      { nombre: "ENCENDEDOR", saldo: 0 },
+      { nombre: "GASEOSA", saldo: 57 },
+      { nombre: "GASEOSA 1.5", saldo: 12 },
+      { nombre: "GINEBRA BOTELLA", saldo: 0 },
+      { nombre: "GINEBRA DL", saldo: 5 },
+      { nombre: "GINEBRA ML", saldo: 2 },
+      { nombre: "LICOR DE CAFE", saldo: 0 },
+      { nombre: "LICOR DE MANZANA", saldo: 3 },
+      { nombre: "LICOR DE MENTA", saldo: 1 },
+      { nombre: "RED BULL", saldo: 1 },
+      { nombre: "RON CALDAS BOT", saldo: 1 },
+      { nombre: "RON CALDAS MED", saldo: 2 },
+      { nombre: "RON DL", saldo: 4 },
+      { nombre: "SMIRNOFF", saldo: 13 },
+      { nombre: "SMIRNOFF BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA BOTELLA", saldo: 0 },
+      { nombre: "TEQUILA LITRO", saldo: 0 },
+      { nombre: "TEQUILA MEDIA", saldo: 0 },
+      { nombre: "TEQUILA ML", saldo: 3 },
+      { nombre: "TRIPLE SEC", saldo: 2 },
+      { nombre: "VINO BOTELLA", saldo: 3 },
+      { nombre: "VINO CASILLERO", saldo: 0 },
+      { nombre: "VODKA ABSOLUT BOT", saldo: 0 },
+      { nombre: "VODKA ABSOLUT MEDIA", saldo: 0 },
+      { nombre: "VODKA DL", saldo: 5 },
+      { nombre: "BUCHANANS BOTELLA", saldo: 2 },
+      { nombre: "BUCHANANS MEDIA", saldo: 0 },
+      { nombre: "WHISKY COCTELERIA", saldo: 0 },
+      { nombre: "OLD PAR BOTELLA", saldo: 1 },
+      { nombre: "OLD PAR MEDIA", saldo: 1 }
+    ],
+    nota: "📦✅ LUNES 07-DIC — TIRILLA LIMPIA EN LAS DOS COLUMNAS Y CRUCE 5/5 PERFECTO. Sexto día consecutivo sin el defecto del tramo final: el POS lleva una semana imprimiendo bien, aunque eso no cierra el caso —el defecto reapareció cuatro veces en noviembre y vuelve cuando menos se espera. ✅ LA INICIAL COINCIDE EXACTO con mi cierre del 06-dic en las 51 referencias, INCLUIDO EL RON CALDAS MEDIA EN 2. Eso valida la corrección que hice ayer al cierre del sábado, donde la tirilla había impreso 1 entrada cuando fueron 2. QUINTA VALIDACIÓN CONSECUTIVA DE LA REGLA DE JUANMA EN DICIEMBRE. ✅ LAS 5 SALIDAS CUADRAN AL PESO contra la tirilla de bar: aguardiente media caucano 6→5, corona 10→8 (2), nacional 75→69 (6), gaseosa 64→57 (7) y tequila ML 4→3. 📌 SIN ENTRADAS HOY, lo que es coherente con un lunes. 🔑 LA SALIDA DE LA MEDIA DE CAUCANO ES EL DATO DEL DÍA: la columna RES. Vr.IVA marcó $60.000 y esa media no aparece en el estanco. Es la primera vez que la columna recoge aguardiente CAUCANO y no antioqueño, lo que amplía la regla. Ver la nota de bar. 🚨 ALERTA DE ABASTECIMIENTO, TERCER DÍA SIN ATENDER: LA CERVEZA IMPORTADA SIGUE EN 1 UNIDAD desde el sábado y la corona bajó a 8. Entre las dos quedan 9 cervezas premium para toda la semana de diciembre, que es la de mayor demanda del año. HAY QUE HACER EL PEDIDO HOY: no es una recomendación, es la diferencia entre vender y no vender el próximo fin de semana. 🚩 Y SIGUE EL DESABASTECIMIENTO DE LICOR FUERTE: tequila botella, media y litro en cero, ginebra botella en cero, Buchanans media en cero, whisky de coctelería en cero, las dos Vodka Absolut en cero, Smirnoff botella en cero y aguardiente Real en cero. Son 17 referencias agotadas sobre 51, EL 33% DE LA CARTA DE LICORES, y la coctelería es el 46% de la venta de diciembre. 📌 UN DATO PARA EL PEDIDO: el tequila se agotó por completo (botella, litro y media en cero, solo quedan 3 ML) y la margarita y el tequila sunrise siguen vendiéndose. Con el costo real de $49.950 la botella documentado el 05-dic, reponerlo es de las decisiones más rentables que hay sobre la mesa."
   }
 ];
 
@@ -23057,6 +23926,87 @@ const PRELOADED_GASTOS = [
       { concepto: "Limones — 6 kilos", valor: 22000, categoria: "Insumos coctelería" }
     ],
     nota: "💸🏆 SÁBADO 28-NOV — GASTOS $364.400 CON CINCO FACTURAS ADJUNTAS Y TODAS CRUZAN AL PESO. ES EL MEJOR DÍA DE SOPORTE DOCUMENTAL DE TODO EL ARCHIVO, superando el de ayer. La nota del turno SUMA EXACTO: $10.000 + $83.560 + $22.540 + $22.000 + $154.300 + $35.000 + $15.000 + $22.000 = $364.400. Decimoséptimo día consecutivo sin errores aritméticos. 📄 LAS CINCO FACTURAS, VERIFICADAS UNA A UNA: Placita Campesina Frutas y Verduras FPT106301 del 28-11 por $83.560 en 26 unidades (carambolo, pulpas de mango, fresa, mora, lulo y maracuyá, piña, uva Isabella, fresa, manzana, agraz y aromáticas); D1 SAS del 28-11 a las 18:58 por $22.540 (toalla de cocina, jugo del valle, salsa de piña y servilletas); cuenta de cobro de galería a nombre de La Sala Gastrobar por $22.000 (1 hierbabuena $10.000, 1 romero $5.000 y 1 mermelada de piña $7.000); Hielos Puracé 28745 por 10 bolsas a $3.500 = $35.000; y Cervezas y Cervezas Ltda POE 67427 del 27-11 por $154.300. ASÍ DEBE VERSE EL SOPORTE TODOS LOS DÍAS. 💰 LA FACTURA DE CERVEZA TRAE EL DATO DE COSTO MÁS VALIOSO DEL MES: 1 canasta Club Colombia Dorada 330x30 por $87.500 ($2.917 la botella) y 1 canasta Poker 330x30 por $66.800 ($2.227 la botella). Promedio $2.572 por unidad, pagado en efectivo, con impoconsumo de $29.808 y IVA de $19.877 incluidos. CON PRECIO DE CARTA DE $9.000, EL MARGEN BRUTO DE LA CERVEZA ES DEL 71%. Es el producto de mejor margen del estanco y hay que protegerlo: cada cerveza que sale sin facturar cuesta $6.428 de margen. 🚩 ESTE COSTO CONTRADICE EL DE $4.370 que derivé de la factura Bavaria del 14-nov ($839.000 por 192 unidades). O esa factura incluía más que cerveza, o eran formatos distintos. HAY QUE REVISARLA para dejar un costo unitario confiable en el modelo. 🧊 10 BOLSAS DE HIELO hoy, después de 13 ayer: 23 bolsas en dos días, $80.500. LA MÁQUINA DE HIELO YA NO ES UNA IDEA, ES UNA DECISIÓN DE INVERSIÓN: a este ritmo el hielo cuesta cerca de $600.000 mensuales y una máquina se paga en menos de un año. 📌 INSUMOS DE COCTELERÍA DEL DÍA: $142.560 entre frutas, hielo, azúcar, limones y hierbas, el 39% de todos los gastos. Coherente con una coctelería de $642.000, pero conviene empezar a medir el costo de insumo por cóctel para saber el margen real por SKU. ✅ DATÁFONO SIN FALTANTE POR PRIMERA VEZ EN SEMANAS: $690.800 contra $690.800 del POS, cero diferencia. El acumulado de noviembre sin conciliar se queda en unos $73.420. 💰 SOBRANTE DE $43.800."
+  },
+  {
+    date: "2026-11-29", total: 178500,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Devolución del sobrante de caja del jueves 26-nov — NO es gasto operativo", valor: 129700, categoria: "Movimiento de caja — NO operativo" },
+      { concepto: "Devolución del sobrante de caja del sábado 28-nov — NO es gasto operativo", valor: 43800, categoria: "Movimiento de caja — NO operativo" }
+    ],
+    nota: "💸🔑 DOMINGO 29-NOV — GASTOS $178.500, PERO SOLO $5.000 SON GASTO REAL. La nota del turno SUMA EXACTO: $5.000 + $129.700 + $43.800 = $178.500. 🔑 LOS $173.500 RESTANTES SON LA DEVOLUCIÓN DE DOS SOBRANTES DE CAJA, Y LA NOTA LOS IDENTIFICA CON FECHA: FALTANTE BASE $129.700 DEL 26/11 y $43.800 DEL 28/11. ✅ AMBAS CIFRAS CRUZAN AL PESO CON MI ARCHIVO: el jueves 26-nov cerró con un sobrante de $129.700 y el sábado 28-nov con $43.800. ES LA PRIMERA VEZ QUE UNA DEVOLUCIÓN DE SOBRANTES SE PUEDE CONCILIAR LÍNEA POR LÍNEA, y confirma que el registro diario del archivo está capturando bien los sobrantes. 📌 PERO CONFIRMA TAMBIÉN EL PROBLEMA DE MÉTODO, QUE YA VIMOS EL 04-DIC CON LOS $114.070 DEL MARTES 01: UN SOBRANTE NUNCA MEJORA EL NETO DEL DÍA EN QUE SE PRODUCE, PORQUE EL FALTANTE NO ENTRA EN LA FÓRMULA DEL NETO, PERO SU DEVOLUCIÓN SÍ CASTIGA EL NETO DEL DÍA EN QUE SE SACA. Resultado: el neto de este domingo está subestimado en $173.500. LIMPIO DEL MOVIMIENTO DE CAJA EL DÍA CERRÓ EN +$55.470 y no en −$118.030; después de arriendo, en −$130.399 y no en −$303.899. 📌 ES EL SEGUNDO CASO DOCUMENTADO DEL MISMO MECANISMO EN DOS SEMANAS ($173.500 aquí y $114.070 el 04-dic, $287.570 en total). HAY QUE FIJAR EL PROCEDIMIENTO DE UNA VEZ: el sobrante se cuenta y se entrega CON ACTA EL MISMO DÍA, y se registra como movimiento de caja, NUNCA como gasto de otro día. Mientras se siga haciendo así, el resultado diario de La Sala va a seguir distorsionado en los dos sentidos. ✅ LO BUENO: EL GASTO OPERATIVO REAL DEL DOMINGO FUERON $5.000 DE COMIDA DEL PERSONAL, el 1,3% de la venta. Sin compras, sin pagos a proveedores y con el datáfono conciliado al peso y faltante de tarjeta en CERO. La caja se manejó impecable; lo que falla es la convención con la que se registran los sobrantes."
+  },
+  {
+    date: "2026-12-01", total: 7870,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 2870, categoria: "Ajuste datáfono" }
+    ],
+    nota: "💸 MARTES 01-DIC — GASTOS $7.870, LOS MÁS BAJOS DE TODO EL ARCHIVO PARA UN DÍA DE OPERACIÓN. La nota del turno SUMA EXACTO: $5.000 + $2.870 = $7.870. Decimoctavo día consecutivo sin errores aritméticos en la libreta. ✅ SOLO DOS LÍNEAS, Y NINGUNA ES UNA COMPRA: comida del personal y el ajuste del datáfono. No salió un peso de la caja por insumos ni por proveedores. 📊 Y ESE ES EL DATO DE GESTIÓN MÁS IMPORTANTE DEL DÍA: con una venta de $1.500.200, los gastos de caja fueron el 0,52% de la venta. Comparado con el 37,2% del martes 24-nov ($251.200 sobre $674.580), es la demostración más limpia de lo que vengo señalando desde la semana pasada: EL RESULTADO DE LA SALA LO DEFINE LA DISCIPLINA DE CAJA MÁS QUE EL VOLUMEN DE VENTA. Hoy coincidieron las dos cosas y por eso el neto fue de $697.250. 💳 FALTANTE DE TARJETA $2.870: el datáfono marcó $1.469.270 (incluida 1 transacción pendiente de $65.000) contra $1.466.400 del POS. El turno lo detectó y lo registró. Noviembre cerró con unos $73.420 en diferencias sin conciliar y diciembre arranca con $2.870. SIGUE PENDIENTE EL EXTRACTO DEL DATÁFONO de octubre y noviembre: ya van cuatro semanas solicitado y con $1,47 millones pasando por datáfono en un solo martes, es el documento más importante que falta. 🚩 PERO OJO CON LO QUE NO ESTÁ AQUÍ: hoy entraron 4 botellas de tequila al inventario y NO HAY NINGÚN GASTO NI TRANSFERENCIA QUE LAS RESPALDE. Ver la nota de inventario. Un día con gastos de $7.870 y mercancía entrando por varios cientos de miles es justo el tipo de desfase que hay que cerrar antes del cierre de mes. 💰 SOBRANTE DE $114.070, el tercero más grande del último mes, y tampoco se repuso. ⚠️ LA BASE PENDIENTE NO SE PUEDE CERRAR HOY porque faltan los cuadres del 29 y el 30 de noviembre. Con lo registrado hasta el 28-nov ($1.793.470) más el sobrante de hoy, va en al menos $1.907.540, y esa cifra solo subirá cuando lleguen los dos días que faltan. SIGUE SIN HACERSE EL CONTEO FÍSICO DE LA CAJA, que es lo único que cierra este frente."
+  },
+  {
+    date: "2026-12-02", total: 89000,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 4000, categoria: "Ajuste datáfono" },
+      { concepto: "Limón Tahití — 1 bulto, factura Cítricos Narváez 10392", valor: 80000, categoria: "Insumos coctelería" }
+    ],
+    nota: "💸 MIÉRCOLES 02-DIC — GASTOS $89.000. La nota del turno SUMA EXACTO: $5.000 + $4.000 + $80.000 = $89.000. Decimonoveno día consecutivo sin errores aritméticos en la libreta. 📄 FACTURA ADJUNTA Y CRUZA AL PESO: Cítricos Narváez Erazo, factura de venta 10392 del 2/12/2026 a nombre de La Sala, 1 bulto de LIMÓN TAHITI por $80.000. 🚩🚩 Y LA FACTURA TRAE ESCRITA A MANO LA ALERTA MÁS IMPORTANTE DEL DÍA: DEBEN 7 DE 80000. Es decir que La Sala le debe a Cítricos Narváez SIETE BULTOS DE LIMÓN A $80.000 CADA UNO = $560.000 DE CUENTA POR PAGAR, anotada por el propio proveedor en su factura. ESA DEUDA NO ESTÁ EN NINGÚN REGISTRO DEL ARCHIVO: no aparece en compras, ni en transferencias, ni en cartera de proveedores. 📌 HAY QUE HACER TRES COSAS ESTA SEMANA: (1) pedirle a Cítricos Narváez el estado de cuenta con las siete facturas pendientes, fecha por fecha, para verificar que la deuda es real y que ninguna ya se pagó por caja; (2) cruzar esas fechas contra los bultos de limón que SÍ aparecen pagados en el archivo —hubo tres pagados de caja entre el 12 y el 14 de noviembre y dos por transferencia, el 14 y el 28 de noviembre— para descartar doble cobro, aplicando la regla de la casa de que una factura se paga por caja O por transferencia pero nunca dos veces; (3) incorporar el saldo verificado a cuentas por pagar. UN PROVEEDOR QUE ANOTA LA DEUDA A MANO EN SU PROPIA FACTURA ESTÁ AVISANDO QUE YA LLEVA DEMASIADO TIEMPO ESPERANDO. 🍋 Y EL DATO DE FONDO: con este bulto, el limón ya va en seis bultos documentados entre noviembre y diciembre más compras sueltas por kilos. ES EL INSUMO MÁS COMPRADO DEL NEGOCIO y a $80.000 el bulto hay margen de sobra para negociar precio por volumen con un solo proveedor. 💳 FALTANTE DE TARJETA $4.000: el datáfono habría marcado $780.400 contra $776.400 del POS. Diciembre acumula $6.870 en dos días. SIGUE PENDIENTE EL EXTRACTO DEL DATÁFONO, ya con cuatro semanas de solicitado. ✅ SIN SOBRANTE NI FALTANTE: el cuadre cerró en CERO EXACTO con $1.012.200 de venta y $6.800 de efectivo. La base no se movió."
+  },
+  {
+    date: "2026-12-03", total: 20500,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 15500, categoria: "Ajuste datáfono" }
+    ],
+    nota: "💸 JUEVES 03-DIC — GASTOS $20.500. La nota del turno SUMA EXACTO: $5.000 + $15.500 = $20.500. Vigésimo día consecutivo sin errores aritméticos en la libreta: el hábito está consolidado y ya no amerita seguimiento. 🚩🚩 PERO EL FALTANTE DE TARJETA ES DE $15.500, Y ESO SÍ ES GRANDE. Es la segunda diferencia de datáfono más alta desde el 19-nov ($29.220) y equivale al 2,1% de la tarjeta del día. El datáfono habría marcado $743.300 contra $727.800 del POS. 📌 Y LA TENDENCIA DE DICIEMBRE ES MALA: $2.870 el día 1, $4.000 el día 2 y $15.500 hoy. TRES DÍAS, $22.370 — más de la tercera parte de todo lo que noviembre acumuló en un mes entero ($73.420). Si diciembre sigue a este ritmo, cierra por encima de $200.000 en diferencias sin conciliar. ⚠️ ESTO YA NO ES UN PENDIENTE ADMINISTRATIVO, ES UNA FUGA. El extracto del datáfono de octubre y noviembre lleva cuatro semanas solicitado y es el único documento que permite saber si las diferencias son propinas digitadas aparte, transacciones anuladas, comisiones que el POS no refleja, o dinero que simplemente no está llegando. MIENTRAS NO ESTÉ EL EXTRACTO NO SE PUEDE DESCARTAR NINGUNA DE LAS CUATRO. SUGIERO PEDIRLO DIRECTAMENTE AL ADQUIRENTE ESTA SEMANA, no al proveedor del datáfono, y pedir el detalle transacción por transacción, no el resumen. ✅ SIN COMPRAS HOY: el único gasto real del día fueron los $5.000 de comida del personal, el 0,6% de la venta. Tercer día de diciembre con la caja prácticamente cerrada, y se nota en el resultado. 🚩 Pero ojo con el reverso de la moneda: hoy entraron 11 unidades de insumo de coctelería al inventario y NO HAY NI UN PESO DE GASTO QUE LAS RESPALDE. Ver la nota de inventario. Una caja impecable no sirve de nada si las compras se están pagando por fuera de ella. 💰 SOBRANTE DE $35.700, sin reponer."
+  },
+  {
+    date: "2026-12-04", total: 378490,
+    items: [
+      { concepto: "Comida de personal", valor: 10000, categoria: "Alimentación personal" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 4020, categoria: "Ajuste datáfono" },
+      { concepto: "Hielo — 10 bolsas a $3.800, factura Hielos Puracé 28772 del 02-dic", valor: 38000, categoria: "Insumos coctelería" },
+      { concepto: "Azúcar — 3 kilos", valor: 16000, categoria: "Insumos coctelería" },
+      { concepto: "Compras D1 S.A.S. — aseo, desechables y abarrotes (factura 03-dic)", valor: 42000, categoria: "Insumos de operación" },
+      { concepto: "Triple sec Tres Plumas 700cc — factura Licores Junior Premium FJ3C103669", valor: 51400, categoria: "Reposición inventario" },
+      { concepto: "Hielo — 10 bolsas a $3.800, factura Hielos Puracé del 04-dic", valor: 38000, categoria: "Insumos coctelería" },
+      { concepto: "Devolución del sobrante de caja del martes 01-dic — NO es gasto operativo", valor: 114070, categoria: "Movimiento de caja — NO operativo" },
+      { concepto: "Coco — 4 libras, cuenta de cobro del 02-dic", valor: 65000, categoria: "Insumos coctelería" }
+    ],
+    nota: "💸🚩 VIERNES 04-DIC — GASTOS $378.490, PERO SOLO $264.420 SON GASTO REAL DE OPERACIÓN. La nota del turno SUMA EXACTO: $10.000 + $4.020 + $38.000 + $16.000 + $42.000 + $51.400 + $38.000 + $114.070 + $65.000 = $378.490. Vigesimoprimer día consecutivo sin errores aritméticos. 🚨 EL HALLAZGO DEL DÍA: LOS $114.070 ROTULADOS COMO FALTANTE MARTES 01/12 NO SON UN GASTO. Es EXACTAMENTE el sobrante que dejó el cuadre del martes 01-dic, devuelto de la caja el viernes. Viene con su propia nota manuscrita: FALTANTE CAJA — MARTES 01/DIC — $114.070. 📌 POR QUÉ IMPORTA: el sobrante del martes NUNCA mejoró el neto de ese día, porque el faltante no entra en la fórmula del neto. Pero su devolución SÍ castiga el neto del viernes, porque entra como gasto. RESULTADO: EL NETO DEL VIERNES ESTÁ SUBESTIMADO EN $114.070. El neto real de hoy, limpio de este movimiento de caja, es $489.860 y no $375.790; y con el arriendo prorrateado el día cierra en +$303.991, no en +$189.921. Lo dejo dentro de gastos porque es la única forma de que la identidad del cuadre cierre, pero PARA EL CIERRE DE MES HAY QUE RECLASIFICARLO COMO MOVIMIENTO DE CAJA. Y conviene definir de una vez el procedimiento: un sobrante se consigna o se entrega con acta el mismo día, no se arrastra tres días y se saca como gasto de otro día. 📄 CINCO FACTURAS ADJUNTAS Y TODAS CRUZAN AL PESO, el mejor soporte documental desde el 28-nov: Hielos Puracé por 10 bolsas del 02-dic ($38.000) y otras 10 del 04-dic ($38.000); D1 SAS del 03-dic por $42.000 (toalla de cocina, leche deslactosada, esponja, limpiador, paños de microfibra, jugo y sal); Licores Junior Premium FJ3C103669 del 02-dic por 1 triple sec Tres Plumas 700cc a $51.400; y cuenta de cobro del 02-dic por 4 libras de coco a $65.000, firmada por Julián Pistala. Más la nota de 3 kilos de azúcar por $16.000. 🧊 EL HIELO SUBIÓ DE PRECIO: pasó de $3.500 a $3.800 la bolsa, un 8,6% más. Y HOY SE COMPRARON 20 BOLSAS, $76.000 EN UN SOLO DÍA. Con 23 bolsas los días 27 y 28 de noviembre y 20 hoy, el hielo va camino de $700.000 mensuales. LA MÁQUINA DE HIELO DEJÓ DE SER UNA SUGERENCIA: con este consumo y este precio se paga en menos de ocho meses y además quita una dependencia diaria. 💳 FALTANTE DE TARJETA $4.020. Diciembre acumula $26.390 en cuatro días contra los $73.420 de todo noviembre. El extracto del datáfono sigue sin llegar y ya lleva un mes solicitado. 📌 GASTO OPERATIVO REAL DEL DÍA: $264.420 sobre una venta de $1.755.300, el 15,1%. Es alto pero razonable para un viernes con 20 comandas de cocina y reposición de hielo, coco y azúcar para el fin de semana."
+  },
+  {
+    date: "2026-12-05", total: 657380,
+    items: [
+      { concepto: "Comida de personal", valor: 10000, categoria: "Alimentación personal" },
+      { concepto: "Decoración de navidad", valor: 100000, categoria: "Publicidad y decoración" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 680, categoria: "Ajuste datáfono" },
+      { concepto: "Arreglo cabina EL BÚNKER ($120.000) + transporte ($22.000) — NO es gasto de La Sala", valor: 142000, categoria: "El Búnker (no operativo)" },
+      { concepto: "Licor D1 S.A.S. — 4 Tequila Newto a $49.950 y 2 Ginebra Dafne a $44.950, factura del 02-dic", valor: 289700, categoria: "Reposición inventario" },
+      { concepto: "Limón Tahití — 1 bulto, factura Cítricos Narváez 10438", valor: 80000, categoria: "Insumos coctelería" },
+      { concepto: "Hielo — 10 bolsas, factura Hielos Puracé 28920 (la factura es por $38.000)", valor: 35000, categoria: "Insumos coctelería" }
+    ],
+    nota: "💸🚩 SÁBADO 05-DIC — GASTOS $657.380, LOS MÁS ALTOS DE DICIEMBRE. La nota del turno SUMA EXACTO: $10.000 + $100.000 + $680 + $142.000 + $289.700 + $80.000 + $35.000 = $657.380. Vigesimosegundo día consecutivo sin errores aritméticos. 🚩🚩 HALLAZGO DEL DÍA: $142.000 QUE NO SON GASTO DE LA SALA. La nota manuscrita adjunta lo dice con todas las letras: ARREGLO CABINA BUNKER $120.000 + TRANSPORTE $22.000 = $142.000. ES UN GASTO DE EL BÚNKER PAGADO DESDE LA CAJA DE LA SALA. No es un gasto operativo del restaurante: es un préstamo entre vinculadas y va directo a la cuenta corriente entre las dos empresas, que ya pasaba de cinco millones y sigue creciendo sin un solo documento formal. EL NETO REAL DEL DÍA, LIMPIO DE ESE MOVIMIENTO, ES $786.290 Y NO $644.290. 📌 Con esto ya van tres mecanismos distintos por los que sale plata o mercancía de La Sala hacia El Búnker sin registro: los traslados de licor facturados en ceros (03-dic), el arriendo compartido, y ahora los gastos del Búnker pagados por caja. HAY QUE FORMALIZAR LA CUENTA CORRIENTE ESTE MES, con un acta que liste cada movimiento de los dos lados y su valor. 🔑🔑 SEGUNDO HALLAZGO, Y ME OBLIGA A CORREGIRME: LA FACTURA DE D1 DEL 02-DIC DA EL COSTO REAL DEL TEQUILA EN $49.950 LA BOTELLA (4 Tequila Newto) y de la ginebra en $44.950 (2 Ginebra Dafne), total $289.700 con $118.190 de impuesto al consumo. EL 01-DIC YO ESTIMÉ LA BOTELLA EN $90.000 Y CONCLUÍ QUE LAS MARGARITAS SE VENDÍAN A COSTO. CON EL COSTO REAL ESA CONCLUSIÓN ERA DEMASIADO PESIMISTA: las 24 margaritas consumieron 4 botellas por $199.800 y facturaron $432.000, así que el costo de tequila por margarita fue $8.325 sobre un precio de $18.000 — un MARGEN BRUTO DEL 53,8%, no del 16,7%. 📌 PERO EL PROBLEMA DE FONDO SIGUE EN PIE Y AHORA SE PUEDE CUANTIFICAR BIEN: 125 ml de tequila por margarita son dos o tres veces la receta estándar. Con un trago de 50 ml el costo caería a unos $3.330 y el margen subiría al 81%. ES DECIR QUE EL SOBREVERTIDO REGALÓ CERCA DE $5.000 POR MARGARITA, unos $120.000 en esa sola noche. LA SOLUCIÓN NO ES QUITAR LA MARGARITA DEL 2x1 SINO MEDIR EL TRAGO CON JIGGER. 📄 CUATRO SOPORTES ADJUNTOS: D1 SAS del 02-dic por $289.700; Cítricos Narváez 10438 del 05-dic por 1 bulto de limón Tahití $80.000; Hielos Puracé 28920 del 05-dic por 10 bolsas; y la nota manuscrita del arreglo de la cabina del Búnker. 🚩 DISCREPANCIA MENOR PERO QUE HAY QUE CORREGIR: LA FACTURA DEL HIELO ES POR $38.000 (10 bolsas a $3.800) Y EL TURNO ANOTÓ $35.000. Son $3.000 que salieron de la caja y no quedaron registrados. La causa es clara: el hielo subió de $3.500 a $3.800 la bolsa y en la libreta se sigue anotando al precio viejo. Hay que avisarle al turno. 🎄 DECORACIÓN DE NAVIDAD $100.000: gasto de temporada, razonable, pero conviene llevarlo aparte para no contaminar el OPEX recurrente. 🍋 Y SIGUE SIN RESOLVERSE LO DE CÍTRICOS NARVÁEZ: la factura del 02-dic traía escrito a mano que se deben 7 bultos de $80.000 ($560.000). Hoy se compró otro bulto. PEDIR EL ESTADO DE CUENTA DEL PROVEEDOR ANTES DEL CIERRE. 💳 FALTANTE DE TARJETA de solo $680, el más bajo de diciembre. Diciembre acumula $27.070 en cinco días."
+  },
+  {
+    date: "2026-12-06", total: 317000,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Pago a Don Luis (proveedor de ron) — TERCERA VEZ SIN MERCANCÍA RECIBIDA", valor: 300000, categoria: "Pago a proveedor por verificar" },
+      { concepto: "Faltante de tarjeta (diferencia datáfono vs POS)", valor: 2000, categoria: "Ajuste datáfono" },
+      { concepto: "Cigarrillos — compra para reventa", valor: 10000, categoria: "Reposición inventario" }
+    ],
+    nota: "💸🚨🚨 DOMINGO 06-DIC — GASTOS $317.000 SOBRE UNA VENTA DE $564.400: EL 56,2%. POR ESO EL DÍA CERRÓ EN NETO NEGATIVO. La nota del turno SUMA EXACTO: $5.000 + $300.000 + $2.000 + $10.000 = $317.000. Vigesimotercer día consecutivo sin errores aritméticos. 🚨 TERCERA VEZ: $300.000 A DON LUIS Y CERO MERCANCÍA. El inventario no registró una sola entrada de ron: Ron DL en 4, ron Caldas botella en 1 y media en 2, idénticos al sábado. 📌 EL HISTORIAL COMPLETO CON ESTE PROVEEDOR, Y ES PARA SENTARSE A MIRARLO HOY: 28-oct $200.000 sin mercancía · 21-nov $100.000 CON mercancía (5 Ron DL, 2 Caldas botella y 1 media) · 24-nov $200.000 sin mercancía · 06-dic $300.000 sin mercancía. SON $800.000 PAGADOS Y SOLO $100.000 CON ENTREGA TRAZABLE. El 87,5% del dinero entregado a este proveedor no tiene contrapartida en el inventario ni una sola factura en el archivo. ⚠️ NO ESTOY AFIRMANDO QUE HAYA UN FRAUDE: puede ser un anticipo, un abono a una deuda vieja o entregas que nadie registró. PERO CUATRO PAGOS EN SEIS SEMANAS SIN UN SOLO DOCUMENTO NO SE PUEDE SEGUIR DEJANDO ABIERTO. LO QUE HAY QUE HACER ESTA SEMANA, SIN EXCEPCIÓN: (1) pedirle a Don Luis el estado de cuenta y las facturas o remisiones de los cuatro pagos; (2) definir quién autoriza los pagos a proveedores y poner un tope para lo que puede salir de caja sin factura; (3) SUSPENDER cualquier nuevo pago a este proveedor hasta que entregue soporte. Mientras tanto lo clasifico como pago por verificar, es decir consumido, que es el tratamiento conservador. 📌 Y DIMENSIONEMOS LO QUE ESTO SIGNIFICA PARA EL DÍA: sin ese pago el domingo habría cerrado en +$151.560 en vez de −$148.440. UN SOLO PAGO SIN SOPORTE SE LLEVÓ EL RESULTADO COMPLETO DE LA JORNADA. 🚬 CIGARRILLOS $10.000: entró 1 paquete y se vendió 1 el mismo día. Compra de reventa menor, correcta. 💳 FALTANTE DE TARJETA $2.000, conciliado contra el datáfono. Diciembre acumula $29.070 en seis días. 💰 SOBRANTE DE $265.000, el más grande del mes, sin reponer. ⚠️ LA BASE SIGUE SIN CONTARSE. Con los sobrantes de diciembre ($114.070 el día 1, $35.700 el 3 y $265.000 hoy) más lo que venía de noviembre, el efectivo sin conciliar en la caja ya es una cifra que nadie conoce con certeza. EL CONTEO FÍSICO CON ACTA FIRMADA ES LA TAREA MÁS URGENTE DEL MES, por encima incluso del 80/20."
+  },
+  {
+    date: "2026-12-07", total: 31000,
+    items: [
+      { concepto: "Comida de personal", valor: 5000, categoria: "Alimentación personal" },
+      { concepto: "Servilletas", valor: 12000, categoria: "Aseo y desechables" },
+      { concepto: "Velas (ambientación del salón)", valor: 14000, categoria: "Insumos de operación" }
+    ],
+    nota: "💸✅ LUNES 07-DIC — GASTOS $31.000, EL 5,9% DE LA VENTA. La nota del turno SUMA EXACTO: $5.000 + $12.000 + $14.000 + $0 = $31.000. Vigesimocuarto día consecutivo sin errores aritméticos en la libreta. ✅✅ FALTANTE DE TARJETA EN CERO POR PRIMERA VEZ EN DICIEMBRE: el datáfono marcó $491.400 contra $491.400 del POS, sin transacciones pendientes. Es el mejor cierre de datáfono del mes y demuestra que cuando el turno concilia bien, la diferencia es cero. 📌 Diciembre cierra su primera semana con $29.070 en diferencias de datáfono acumuladas, contra $73.420 de todo noviembre. La tendencia mejoró en los últimos tres días ($680, $2.000 y $0), pero EL EXTRACTO SIGUE SIN LLEGAR y ya lleva cinco semanas solicitado. 🕯️ VELAS $14.000 Y SERVILLETAS $12.000: insumos de operación, correctos. Las velas ya van en tres compras documentadas ($21.000 el 25-nov y $14.000 hoy); conviene llevar el conteo para presupuestarlas en el OPEX mensual junto con el hielo y los desechables. ✅ SIN COMPRAS DE INVENTARIO HOY Y SIN PAGOS A PROVEEDORES. Después del domingo, es un alivio. 📌 BALANCE DE GASTOS DE LA PRIMERA SEMANA DE DICIEMBRE: $1.501.240 en siete días sobre $9.014.500 de venta, el 16,7%. PERO DE ESOS, $556.070 NO SON GASTO OPERATIVO DE LA SALA: $114.070 de devolución del sobrante del martes, $142.000 de gastos de El Búnker y $300.000 pagados a Don Luis sin mercancía. EL GASTO OPERATIVO REAL FUE $945.170, EL 10,5% DE LA VENTA, que es una cifra sana. LA SALA NO TIENE UN PROBLEMA DE GASTO: TIENE UN PROBLEMA DE PLATA QUE SALE POR CANALES QUE NADIE CONTROLA. 💰 SOBRANTE DE $131.000 sin reponer, segundo día consecutivo con sobrante grande."
   }
 ];
 
@@ -23425,6 +24375,41 @@ const PRELOADED_CUENTAS_POR_COBRAR = [
 
 
 const PRELOADED_GASTOS_TRANSFERENCIA = [
+  {
+    date: "2026-12-01", semana: 36, periodo: "Sem 1 dic (30 nov - 6 dic)",
+    concepto: "Arriendo La Sala — mes de noviembre",
+    categoria: "Arriendo — COSTO OPERATIVO FIJO",
+    valor: 2400000,
+    nota: "🏠🚩 ABONO AL ARRIENDO DE NOVIEMBRE — CONFIRMADO POR JUANMA EL 16-DIC: EL PAGO ES PARCIAL. 📌 ESO DEJA UN SALDO PENDIENTE Y HAY QUE LLEVARLO A CUENTAS POR PAGAR ANTES DEL CIERRE. La referencia más confiable del archivo es el pago del 18-ago, que cubrió el mes completo de agosto por $4.666.251. Sobre esa base, de noviembre quedarían pendientes del orden de $2.266.251. 📌 Y NO ES LA PRIMERA VEZ: el 19-oct ya se había hecho un PAGO PARCIAL de $2.122.070. CON ESTE SON DOS MESES SEGUIDOS DE ARRIENDO ABONADO A MEDIAS, lo que significa que hay un saldo acumulado con el arrendador que el archivo no tiene cuantificado. HAY QUE PEDIR EL ESTADO DE CUENTA DEL ARRENDADOR: es el único costo fijo grande que puede acumularse en silencio hasta volverse un problema de permanencia en el local. ✅ LO QUE SÍ QUEDA CONFIRMADO: el prorrateo de $185.869 por día operado que vengo usando en las notas diarias SIGUE SIENDO VÁLIDO, porque el canon mensual de La Sala está en el orden de los $4,7 millones y no de los $2,4 millones que se pagaron. Todas las cifras de resultado después de arriendo del archivo se mantienen como están. ⚠️ NOTA TÉCNICA IMPORTANTE PARA NO CONTAR DOS VECES: al entrar como transferencia, este abono YA RESTA del neto acumulado. Las líneas de resultado después de arriendo que aparecen en las notas de cada día usan el prorrateo diario y son UNA VISTA SEPARADA. No se pueden sumar las dos. 📄 PENDIENTES CONCRETOS: (1) estado de cuenta del arrendador con el saldo real a noviembre; (2) el contrato de arrendamiento, para fijar el canon vigente y cómo se reparte con El Búnker; (3) definir una fecha fija de pago mensual, porque pagar el arriendo por abonos es la forma más cara de financiarse."
+  },
+  {
+    date: "2026-12-04", semana: 36, periodo: "Sem 1 dic (30 nov - 6 dic)",
+    concepto: "Abono a Licores Junior",
+    categoria: "Bebidas/Licor",
+    valor: 1000000,
+    nota: "🍾 ABONO AL PROVEEDOR DE LICOR MÁS GRANDE DEL NEGOCIO. Licores Junior acumula $20.129.975 en el archivo entre marzo y noviembre, muy por encima de Bavaria ($11,1 millones) y de cualquier otro tercero. 📌 LA PALABRA ABONO ES LA CLAVE: significa que hay una CUENTA CORRIENTE ABIERTA con este proveedor y que el archivo no tiene su saldo. En todo el año solo aparecen pagos sueltos —quince transferencias desde mayo, desde $223.000 hasta $2.593.000— sin un solo estado de cuenta. 📄 HAY QUE PEDIR EL ESTADO DE CUENTA DE LICORES JUNIOR AL CIERRE DE NOVIEMBRE, con las facturas pendientes una por una. Es el mismo problema que destapó Cítricos Narváez cuando anotó a mano en su factura que se le deben siete bultos de limón: UN PROVEEDOR DE $20 MILLONES AL AÑO SIN SALDO CONOCIDO ES EL MAYOR RIESGO DE PASIVO OCULTO QUE TIENE EL NEGOCIO. 📌 Y conviene cruzarlo con la factura FJ3C103669 del 02-dic (el triple sec de $51.400), que sí está pagada por caja, para no contarla dos veces: aplica la regla de la casa de que una factura se paga por caja O por transferencia, nunca las dos."
+  },
+  {
+    date: "2026-12-05", semana: 36, periodo: "Sem 1 dic (30 nov - 6 dic)",
+    concepto: "Pago Claro — dos meses de servicio",
+    categoria: "Servicios públicos — COSTO OPERATIVO FIJO",
+    valor: 258125,
+    nota: "📡 INTERNET Y TELEFONÍA, DOS MESES EN UN SOLO PAGO: $129.062 por mes. 📌 ES LA PRIMERA VEZ EN TODO EL ARCHIVO QUE APARECE UN PAGO DE CLARO, y llega con dos meses acumulados. Eso confirma algo que ya veníamos viendo con la administración de septiembre (pagada el 24-nov, con dos meses de retraso) y con el arriendo: LOS COSTOS FIJOS NO SE ESTÁN PAGANDO AL DÍA, se acumulan y se abonan cuando hay caja. 📌 CONSECUENCIA PARA EL RESULTADO MENSUAL: los meses en que no se paga quedan artificialmente buenos y el mes en que se paga todo junto queda artificialmente malo. Para el cierre contable hay que CAUSAR los costos fijos en el mes que corresponden, no en el que se pagan. 📄 PENDIENTE CONCRETO: armar la lista completa de costos fijos mensuales de La Sala —arriendo, Claro, administración, servicios públicos, seguridad social si aplica— con su valor y su día de pago. Hoy el archivo no la tiene y sin ella no se puede calcular un punto de equilibrio confiable."
+  },
+  {
+    date: "2026-12-09", semana: 37, periodo: "Sem 2 dic (7 - 13 dic)",
+    concepto: "Plástico vinipel para cubrir muebles",
+    categoria: "Mantenimiento",
+    valor: 96000,
+    nota: "🛠️ VINIPEL PARA CUBRIR MUEBLES. Monto menor, pero el concepto dice algo: CUBRIR LOS MUEBLES SOLO SE HACE ANTES DE PINTAR, DE UNA OBRA O DE UNA FUMIGACIÓN. 📌 Vale la pena saber qué trabajo se está haciendo, porque si hay una adecuación en curso puede implicar días de cierre, más gastos por venir y posiblemente CAPEX que no debería ir al P&G del mes sino activarse. 📌 Conviene además cruzarlo con el Plan de Fase 2 de remodelación que está en los documentos del proyecto, para saber si este gasto pertenece a ese plan o es mantenimiento corriente."
+  },
+  {
+    date: "2026-12-10", semana: 37, periodo: "Sem 2 dic (7 - 13 dic)",
+    concepto: "Pago coctelería Milton",
+    categoria: "Servicios/Otros",
+    valor: 1000000,
+    nota: "🍸🚩 UN MILLÓN DE PESOS Y NO SE SABE QUÉ ES. El concepto PAGO COCTELERÍA MILTON no permite clasificarlo y Milton no aparece en ningún otro registro del archivo: ni en nómina, ni en proveedores, ni en transferencias anteriores. 📌 POR EL MONTO MERECE ACLARACIÓN INMEDIATA. Las lecturas posibles son muy distintas entre sí y cada una tiene un tratamiento contable diferente: si es el pago a un bartender o a un asesor de coctelería, es NÓMINA u HONORARIOS y necesita contrato o cuenta de cobro y posible retención; si es la compra de insumos o de una carta de coctelería, es INVENTARIO o un intangible; si es un curso o capacitación del equipo, es CAPACITACIÓN y es deducible con factura; si es un equipo o una barra, es ACTIVO FIJO y se deprecia, no se lleva al gasto del mes. 📄 TRES PREGUNTAS: ¿quién es Milton y qué prestó o entregó? ¿hay factura, cuenta de cobro o contrato? ¿es un pago único o el primero de varios? Mientras tanto queda como servicio por identificar, que resta del neto, que es el tratamiento conservador. 📌 CONTEXTO QUE LO HACE MÁS RELEVANTE: la coctelería es el 29,6% de la venta de diciembre y el producto de mejor margen del negocio. Si este millón es una inversión en mejorar la carta de cócteles, puede ser de lo más rentable que se ha hecho — pero hay que poder demostrarlo."
+  },
   {
     date: "2026-11-26", semana: 35, periodo: "Sem 4 nov (23 - 29 nov)",
     concepto: "Entrega de efectivo para completar la base de caja de La Sala",
@@ -23809,7 +24794,7 @@ export default function App(){
   const [gastosData,setGastosData]=useState([]);
   const [gastosTransfData,setGastosTransfData]=useState([]);
   const [view,setView]=useState("dashboard");
-  const [selDate,setSelDate]=useState("2026-11-28");
+  const [selDate,setSelDate]=useState("2026-12-07");
   const [loading,setLoading]=useState(true);
 
   useEffect(()=>{
@@ -24266,6 +25251,27 @@ function DashboardGeneral({cuadres,cocina,gastos,gastosTransf,inventarios,bar}){
   const _nSal=_ntr.reduce((s,g)=>s+((g.valor||0)>0?(g.valor||0):0),0);
   const _nExc=(gastosTransf||[]).filter(g=>g.date>=NETO_RESET.desde&&_NETO_EXCL.test(g.categoria||"")).reduce((s,g)=>s+(g.valor||0),0);
   const _nSaldo=NETO_RESET.saldo_inicial+_nAcum+_nIng-_nSal;
+
+  // ── LIMPIEZA DE PARTIDAS NO OPERATIVAS (instrucción de Juanma, 16-dic-2026) ──
+  // Dentro de la línea GASTOS del cuadre del POS viajan conceptos que NO son gasto de
+  // operación de La Sala y que por tanto castigan el resultado sin ser un costo:
+  //   (1) Movimientos de caja — reposiciones y devoluciones de sobrante. La plata nunca
+  //       salió del negocio: estaba en el cajón y se entregó o se repuso otro día.
+  //   (2) Gastos de El Búnker pagados desde esta caja. Es un préstamo entre vinculadas,
+  //       va a la cuenta corriente, no al P&G de La Sala.
+  //   (3) Pagos a proveedor sin mercancía recibida. Es un anticipo o una cuenta por cobrar
+  //       hasta que el proveedor entregue o devuelva; no es consumo del periodo.
+  // Se aplican por CATEGORÍA, no por fecha, para que la regla siga valiendo hacia adelante.
+  const _NO_OP=/movimiento de caja|b[uú]nker \(no operativo\)|por verificar/i;
+  const _noOpDet=(gastos||[]).filter(g=>g.date>=NETO_RESET.desde)
+    .flatMap(g=>(g.items||[]).filter(i=>_NO_OP.test(i.categoria||"")).map(i=>({date:g.date,...i})));
+  const _noOp=_noOpDet.reduce((s,i)=>s+(i.valor||0),0);
+  const _grp=(rx)=>_noOpDet.filter(i=>rx.test(i.categoria||"")).reduce((s,i)=>s+(i.valor||0),0);
+  const _noOpCaja=_grp(/movimiento de caja/i);
+  const _noOpBunker=_grp(/b[uú]nker/i);
+  const _noOpProv=_grp(/por verificar/i);
+  const _nLimpio=_nSaldo+_noOp;
+
   const _nUlt=_nd.length?_nd[_nd.length-1].date:NETO_RESET.desde;
   const _NL=({lbl,val,col,bold,sub})=>(
     <div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",padding:"9px 0",borderBottom:`1px solid ${C.bdr}`}}>
@@ -24284,16 +25290,50 @@ function DashboardGeneral({cuadres,cocina,gastos,gastosTransf,inventarios,bar}){
       <_NL lbl="Neto generado en los cuadres" sub={`${_nd.length} día${_nd.length===1?"":"s"} desde el ${fmtD(NETO_RESET.desde)}`} val={_nAcum}/>
       {_nIng>0&&<_NL lbl="Recaudos que entraron a banco" sub="cartera cobrada — no venía en los cuadres" val={_nIng}/>}
       {_nSal>0&&<_NL lbl="Salidas de dinero por transferencia" sub={`${_ntr.filter(g=>(g.valor||0)>0).length} pago${_ntr.filter(g=>(g.valor||0)>0).length===1?"":"s"} — compras, proveedores y reposición`} val={-_nSal}/>}
+      <_NL lbl="Neto según convención de caja" sub={`al ${fmtD(_nUlt)}`} val={_nSaldo} col={C.dim}/>
+
+      {_noOp>0&&<>
+        <div style={{marginTop:14,paddingTop:10,borderTop:`1px dashed ${C.gold}40`}}>
+          <div style={{fontSize:12,color:C.gold,textTransform:"uppercase",letterSpacing:1.2,fontWeight:700}}>Partidas no operativas devueltas al resultado</div>
+          <div style={{fontSize:11,color:C.muted,marginTop:3,lineHeight:1.45}}>
+            Viajan dentro de la línea GASTOS del POS pero no son costo de operación de La Sala.
+            Se devuelven al resultado para ver el neto real del negocio.
+          </div>
+        </div>
+        {_noOpCaja>0&&<_NL lbl="Movimientos de caja" sub="reposiciones y devoluciones de sobrante — la plata nunca salió" val={_noOpCaja} col={C.cyan}/>}
+        {_noOpBunker>0&&<_NL lbl="Gastos de El Búnker pagados por La Sala" sub="préstamo entre vinculadas — va a cuenta corriente" val={_noOpBunker} col={C.cyan}/>}
+        {_noOpProv>0&&<_NL lbl="Pagos a proveedor sin mercancía" sub="anticipo o cuenta por cobrar hasta que entregue" val={_noOpProv} col={C.cyan}/>}
+      </>}
+
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-end",marginTop:14,paddingTop:12,borderTop:`2px solid ${C.gold}50`}}>
         <div>
-          <div style={{fontSize:13,color:C.dim,textTransform:"uppercase",letterSpacing:1.5}}>Neto acumulado actual</div>
-          <div style={{fontSize:12,color:C.muted,marginTop:2}}>al {fmtD(_nUlt)}</div>
-          {_nExc!==0&&<div style={{fontSize:11,color:C.muted,marginTop:6,maxWidth:340,lineHeight:1.4}}>Convención de caja: toda salida real resta. Solo queda fuera {fmtF(Math.abs(_nExc))} que no es plata de La Sala saliendo (inyección de capital y movimientos entre banco y base).</div>}
+          <div style={{fontSize:13,color:C.dim,textTransform:"uppercase",letterSpacing:1.5}}>Neto acumulado limpio</div>
+          <div style={{fontSize:12,color:C.muted,marginTop:2}}>al {fmtD(_nUlt)} · {_nd.length} día{_nd.length===1?"":"s"} operados</div>
+          <div style={{fontSize:11,color:C.muted,marginTop:6,maxWidth:360,lineHeight:1.45}}>
+            Convención de caja ({fmtF(_nSaldo)}) más {fmtF(_noOp)} de partidas no operativas.
+            {_nExc!==0&&` Queda fuera ${fmtF(Math.abs(_nExc))} de inyección de capital y movimientos entre banco y base.`}
+          </div>
         </div>
-        <div style={{fontSize:36,fontWeight:800,fontFamily:"'Poppins',sans-serif",color:_nSaldo<0?C.red:_nSaldo>0?C.green:C.text,fontVariantNumeric:"tabular-nums"}}>
-          {_nSaldo<0?"−":"+"}{fmtF(Math.abs(_nSaldo))}
+        <div style={{textAlign:"right"}}>
+          <div style={{fontSize:36,fontWeight:800,fontFamily:"'Poppins',sans-serif",color:_nLimpio<0?C.red:_nLimpio>0?C.green:C.text,fontVariantNumeric:"tabular-nums"}}>
+            {_nLimpio<0?"−":"+"}{fmtF(Math.abs(_nLimpio))}
+          </div>
+          <div style={{fontSize:11,color:C.muted,marginTop:2}}>neto POS puro: {fmtF(NETO_RESET.saldo_inicial+_nAcum)}</div>
         </div>
       </div>
+
+      {_noOpDet.length>0&&<details style={{marginTop:12}}>
+        <summary style={{cursor:"pointer",fontSize:12,color:C.gold,fontWeight:600}}>Ver el detalle de las {_noOpDet.length} partidas no operativas</summary>
+        <div style={{marginTop:8}}>
+          {_noOpDet.slice().sort((a,b)=>a.date<b.date?-1:1).map((i,k)=>(
+            <div key={k} style={{display:"flex",justifyContent:"space-between",gap:10,padding:"4px 0",borderBottom:`1px solid ${C.bdr}25`,fontSize:11.5}}>
+              <span style={{color:C.muted,minWidth:72}}>{fmtD(i.date)}</span>
+              <span style={{flex:1,color:C.dim}}>{i.concepto}</span>
+              <span style={{color:C.cyan,fontWeight:600,fontVariantNumeric:"tabular-nums"}}>{fmtF(i.valor)}</span>
+            </div>
+          ))}
+        </div>
+      </details>}
     </Card>
     {/* ═══ META MENSUAL ═══ */}
     <Card style={{background:`linear-gradient(135deg,${C.card} 0%,#1a1510 100%)`,padding:22,marginBottom:16}}>
@@ -25843,7 +26883,7 @@ function BarModule({bar,cuadres,catalog}){
 }
 
 function ComprasModule({compras,cartera,cxc}){
-  const HOY="2026-11-28";
+  const HOY="2026-12-07";
   const cxcList=(cxc||[]).filter(c=>c.estado!=="cobrada");
   const cxcTotal=cxcList.reduce((a,c)=>a+(c.valor||0),0);
   const cxcVenc=cxcList.filter(c=>c.vence<HOY);
